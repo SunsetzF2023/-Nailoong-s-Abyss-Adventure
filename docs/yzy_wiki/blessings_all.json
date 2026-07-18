@@ -1,0 +1,708 @@
+{
+  "普通": [
+    {
+      "name": "倒计时",
+      "rarity": "普通",
+      "description": "回合开始时，获得当前回合数的审判"
+    },
+    {
+      "name": "兽性激发",
+      "rarity": "普通",
+      "description": "回合开始时，获得当前回合数的狂怒"
+    },
+    {
+      "name": "力量焊接",
+      "rarity": "普通",
+      "description": "当你在战斗中升级卡牌时，将其永久升级"
+    },
+    {
+      "name": "卡牌图册",
+      "rarity": "普通",
+      "description": "初始法力-4。本局游戏每获得1张牌，初始法力+2"
+    },
+    {
+      "name": "同步音律",
+      "rarity": "普通",
+      "description": "当你使用咒术牌时，抽I张相同消耗的咒术牌并使其效果翻倍（每次战斗触发1次）"
+    },
+    {
+      "name": "喧闹鬼",
+      "rarity": "普通",
+      "description": "第1个回合，你有20%几卒闪避任何伤害"
+    },
+    {
+      "name": "圣水",
+      "rarity": "普通",
+      "description": "你每恢复3点生命，获得1点法力"
+    },
+    {
+      "name": "大钱堆",
+      "rarity": "普通",
+      "description": "金币+40"
+    },
+    {
+      "name": "奶酪陷阱",
+      "rarity": "普通",
+      "description": "装备牌造成的伤害+1"
+    },
+    {
+      "name": "如法炮制",
+      "rarity": "普通",
+      "description": "复制你每次战斗使用的第I张行动牌，洗入你的牌组"
+    },
+    {
+      "name": "寒风凛冽",
+      "rarity": "普通",
+      "description": "初始法力+5。寒冷在回合结束时保留一半"
+    },
+    {
+      "name": "巫师响指",
+      "rarity": "普通",
+      "description": "每次战斗，将你抽到的前2张咒木牌的法力消耗变为0"
+    },
+    {
+      "name": "干净利落",
+      "rarity": "普通",
+      "description": "从你的牌组中选择I张牌删除"
+    },
+    {
+      "name": "幸运星",
+      "rarity": "普通",
+      "description": "战斗开始时，获得I张临时的随机咒术牌，所有临时的咒术牌消耗-3"
+    },
+    {
+      "name": "强化专家",
+      "rarity": "普通",
+      "description": "升级你所有可升级的牌"
+    },
+    {
+      "name": "忍耐力",
+      "rarity": "普通",
+      "description": "当你受到伤害时，10%几率抽1张牌"
+    },
+    {
+      "name": "忏悔之灵",
+      "rarity": "普通",
+      "description": "当你使用咒术牌时，获得忏悔*1"
+    },
+    {
+      "name": "时间沙漏",
+      "rarity": "普通",
+      "description": "基础行动力+1"
+    },
+    {
+      "name": "暗影之泉",
+      "rarity": "普通",
+      "description": "每当你使用1张牌，获得2点生命上限"
+    },
+    {
+      "name": "曼德拉草",
+      "rarity": "普通",
+      "description": "每当你在战斗中移除1张牌，获得护甲*1"
+    },
+    {
+      "name": "月之镜",
+      "rarity": "普通",
+      "description": "第1个回合，当你使用原本法力消耗小于5的咒术牌时，获得1张临时的复制"
+    },
+    {
+      "name": "月光启迪",
+      "rarity": "普通",
+      "description": "当你使用祷告牌时，其计时自动加快1回合"
+    },
+    {
+      "name": "月华",
+      "rarity": "普通",
+      "description": "立即重置你的探索技能，本次游戏当你使用探索技能时，其冷却-1"
+    },
+    {
+      "name": "有备而来",
+      "rarity": "普通",
+      "description": "获得I个装备槽"
+    },
+    {
+      "name": "止血绷带",
+      "rarity": "普通",
+      "description": "使用行动牌时，恢复1点生命"
+    },
+    {
+      "name": "死神硬币",
+      "rarity": "普通",
+      "description": "战斗开始时，获得I张死神硬币"
+    },
+    {
+      "name": "毒性叠加",
+      "rarity": "普通",
+      "description": "回合结束时，敌方每有I种药物效果，敌方所有药物效果+1"
+    },
+    {
+      "name": "法力结晶",
+      "rarity": "普通",
+      "description": "回合开始时获得3点法力"
+    },
+    {
+      "name": "波纹呼吸",
+      "rarity": "普通",
+      "description": "每个回合结束，消耗所有行动力每消耗1点获得2点法力"
+    },
+    {
+      "name": "流星镖",
+      "rarity": "普通",
+      "description": "回合结束时，获得数张临时的流星镖，直到手牌达到抽牌上限（流星镖造成1点伤害）"
+    },
+    {
+      "name": "火焰掌控",
+      "rarity": "普通",
+      "description": "每当你使用原本法力消耗不低于5的咒术牌时造成3点火属性伤害"
+    },
+    {
+      "name": "灵兽庇护",
+      "rarity": "普通",
+      "description": "合成时，恢复2点生命"
+    },
+    {
+      "name": "灵魂曙光",
+      "rarity": "普通",
+      "description": "生命上限+5，战斗胜利后，恢复10%生命"
+    },
+    {
+      "name": "炙热火焰",
+      "rarity": "普通",
+      "description": "敌方每使用1张牌受到1点火属性伤害"
+    },
+    {
+      "name": "特效药",
+      "rarity": "普通",
+      "description": "Boss战斗开始时，获得1张特效药"
+    },
+    {
+      "name": "猫之优雅",
+      "rarity": "普通",
+      "description": "战斗开始时，获得2点行动力"
+    },
+    {
+      "name": "甘露",
+      "rarity": "普通",
+      "description": "战斗开始时，获得I张随机素材"
+    },
+    {
+      "name": "礼品卡",
+      "rarity": "普通",
+      "description": "每个卡牌商店最右边的卡牌必定打对折"
+    },
+    {
+      "name": "秘密武器",
+      "rarity": "普通",
+      "description": "当你抽空牌组时，造成等同于你携带牌数量的伤害"
+    },
+    {
+      "name": "考古之旅",
+      "rarity": "普通",
+      "description": "战斗开始时，获得I张随机远古宝藏"
+    },
+    {
+      "name": "能量萃取",
+      "rarity": "普通",
+      "description": "每当使用法力牌时，获得2点法力"
+    },
+    {
+      "name": "自然掌控",
+      "rarity": "普通",
+      "description": "在战斗中生成的卡牌法力消耗-1"
+    },
+    {
+      "name": "船载火炮",
+      "rarity": "普通",
+      "description": "每装备1张装备牌，造成6点火属性伤害"
+    },
+    {
+      "name": "营地篝火",
+      "rarity": "普通",
+      "description": "角色升级时的卡牌奖励会额外复制1张到你的牌组"
+    },
+    {
+      "name": "蜘蛛之毒",
+      "rarity": "普通",
+      "description": "每回合使敌方获得2点中毒"
+    },
+    {
+      "name": "连锁炸药",
+      "rarity": "普通",
+      "description": "自己每有1张反制牌被触发，造成2点伤害"
+    },
+    {
+      "name": "迷你护盾",
+      "rarity": "普通",
+      "description": "生命上限+5，每次战斗获得护甲*5"
+    },
+    {
+      "name": "逃脱魔术",
+      "rarity": "普通",
+      "description": "每使用1张反制牌，本回合法力消耗-1"
+    },
+    {
+      "name": "邪恶祭祀",
+      "rarity": "普通",
+      "description": "回合开始时，吸收对方2点生命及生命上限"
+    },
+    {
+      "name": "野性之火",
+      "rarity": "普通",
+      "description": "战斗开始时，所有手牌的行动力消耗-1"
+    },
+    {
+      "name": "量产专家",
+      "rarity": "普通",
+      "description": "当你在商店购买1张牌，其余卡牌价格减半"
+    },
+    {
+      "name": "闪电神经",
+      "rarity": "普通",
+      "description": "每当你闪避任何伤害，对敌方造成6点闪电伤害"
+    },
+    {
+      "name": "隐者秘药",
+      "rarity": "普通",
+      "description": "生命上限-6。本局游戏每获得1张牌，生命上限+3"
+    },
+    {
+      "name": "集结号角",
+      "rarity": "普通",
+      "description": "当你使用行动牌时，从牌组使用I张攻击牌"
+    },
+    {
+      "name": "音乐盒",
+      "rarity": "普通",
+      "description": "生命上限+5，初始法力+5，金币+5"
+    },
+    {
+      "name": "预兆",
+      "rarity": "普通",
+      "description": "当你查看卡牌时，可以额外查看1张"
+    },
+    {
+      "name": "驱逐黑暗",
+      "rarity": "普通",
+      "description": "每过量恢复2点生命，造成1点穿刺伤害"
+    },
+    {
+      "name": "骷髅护符",
+      "rarity": "普通",
+      "description": "生命上限+5，每次战斗抵抗一次大于7点的伤害"
+    },
+    {
+      "name": "魔法反射",
+      "rarity": "普通",
+      "description": "将你的普通攻击强化为魔法反射"
+    },
+    {
+      "name": "鹰之警觉",
+      "rarity": "普通",
+      "description": "每次战斗，无效敌方使用的第1张牌"
+    },
+    {
+      "name": "鹿之轻盈",
+      "rarity": "普通",
+      "description": "战斗开始时，额外抽I张牌"
+    }
+  ],
+  "潘多拉": [
+    {
+      "name": "亡者契约",
+      "rarity": "潘多拉",
+      "description": "当前生命-15，生命上限+15"
+    },
+    {
+      "name": "亢奋之书",
+      "rarity": "潘多拉",
+      "description": "获得2个装备槽，战斗开始时少抽I张牌"
+    },
+    {
+      "name": "双头剑",
+      "rarity": "潘多拉",
+      "description": "造成伤害+1，受到伤害＋"
+    },
+    {
+      "name": "古董",
+      "rarity": "潘多拉",
+      "description": "随机获得I件装备"
+    },
+    {
+      "name": "吸血魔典",
+      "rarity": "潘多拉",
+      "description": "每造成5点伤害，恢复1点生命。生命上限-5"
+    },
+    {
+      "name": "复制幻象",
+      "rarity": "潘多拉",
+      "description": "复制你牌组的1张牌，获得2张减速"
+    },
+    {
+      "name": "天使法典",
+      "rarity": "潘多拉",
+      "description": "生命上限+10，随机获得3张牌"
+    },
+    {
+      "name": "小丑戏法",
+      "rarity": "潘多拉",
+      "description": "抽牌数+，将4张“恶作剧”放入牌组"
+    },
+    {
+      "name": "恶魔沙漏",
+      "rarity": "潘多拉",
+      "description": "基础行动力+，生命上限-8"
+    },
+    {
+      "name": "恶魔法典",
+      "rarity": "潘多拉",
+      "description": "抽牌数+1，基础行动力-1，生命上限-8"
+    },
+    {
+      "name": "惊奇魔典",
+      "rarity": "潘多拉",
+      "description": "每2个回合，获得I张临时的随机咒术牌。拾取时，失去8生命"
+    },
+    {
+      "name": "放血",
+      "rarity": "潘多拉",
+      "description": "复制你牌组的1张牌，生命上限-12"
+    },
+    {
+      "name": "暂避锋芒",
+      "rarity": "潘多拉",
+      "description": "抽牌数+1，在敌方回合受到伤害时，丢弃1张手牌"
+    },
+    {
+      "name": "武器之书",
+      "rarity": "潘多拉",
+      "description": "获得1个装备槽，所有怪物装备1把“短剑”"
+    },
+    {
+      "name": "沉重宝箱",
+      "rarity": "潘多拉",
+      "description": "回合开始时，抽I张牌并且生命上限-8"
+    },
+    {
+      "name": "灾厄之力",
+      "rarity": "潘多拉",
+      "description": "初始法力+12，生命上限-6"
+    },
+    {
+      "name": "猪皮背包",
+      "rarity": "潘多拉",
+      "description": "获得2个装备槽，基础行动力-1"
+    },
+    {
+      "name": "禁忌附魔",
+      "rarity": "潘多拉",
+      "description": "获得2个装备槽.战斗开始时少抽I张牌"
+    },
+    {
+      "name": "贪婪之手",
+      "rarity": "潘多拉",
+      "description": "获得80金币，章节结束时失去所有金币"
+    },
+    {
+      "name": "零件交易",
+      "rarity": "潘多拉",
+      "description": "所有卡牌等级-1，每有1张等级-1，获得20金币"
+    },
+    {
+      "name": "魔箱",
+      "rarity": "潘多拉",
+      "description": "法力牌使用后被移除，并效果翻倍"
+    }
+  ],
+  "稀有": [
+    {
+      "name": "争强好胜",
+      "rarity": "稀有",
+      "description": "每个回合，获得I张临时的随机攻击牌"
+    },
+    {
+      "name": "交叉火力",
+      "rarity": "稀有",
+      "description": "你每造成10次伤害，敌方获得1点易伤"
+    },
+    {
+      "name": "冰焰篝火",
+      "rarity": "稀有",
+      "description": "回合开始时，你造成的火属性伤害+2，敌方获得6点寒冷"
+    },
+    {
+      "name": "冰镇",
+      "rarity": "稀有",
+      "description": "每获得点强效，敌方获得6点寒冷"
+    },
+    {
+      "name": "冲锋号角",
+      "rarity": "稀有",
+      "description": "普通攻击的伤害+2"
+    },
+    {
+      "name": "凤凰羽毛",
+      "rarity": "稀有",
+      "description": "下次死亡时重生，并恢复所有生命值"
+    },
+    {
+      "name": "前世记忆",
+      "rarity": "稀有",
+      "description": "每当1张牌因为效果洗入你的牌组，将其消耗变为一半（向下取整）"
+    },
+    {
+      "name": "剑术训练",
+      "rarity": "稀有",
+      "description": "你对敌人造成的伤害+1"
+    },
+    {
+      "name": "匕首大师",
+      "rarity": "稀有",
+      "description": "当你的装备牌造成伤害时，额外再造成1次1点伤害"
+    },
+    {
+      "name": "双手施法",
+      "rarity": "稀有",
+      "description": "每次战斗中使用的第1张咒术牌翻倍"
+    },
+    {
+      "name": "反应力",
+      "rarity": "稀有",
+      "description": "你有20%几率闪避任何伤害"
+    },
+    {
+      "name": "召唤卡牌",
+      "rarity": "稀有",
+      "description": "战斗开始时，少抽I张牌，获得所有手牌的临时复制"
+    },
+    {
+      "name": "召唤机甲",
+      "rarity": "稀有",
+      "description": "回合开始时，获得7点护甲"
+    },
+    {
+      "name": "回归自然",
+      "rarity": "稀有",
+      "description": "本局游戏探索技能冷却-2"
+    },
+    {
+      "name": "基因改造",
+      "rarity": "稀有",
+      "description": "当你因为效果将牌洗入自己牌组时，洗入数量翻倍"
+    },
+    {
+      "name": "多多益善",
+      "rarity": "稀有",
+      "description": "复制牌组中的1张卡"
+    },
+    {
+      "name": "娴熟戏法",
+      "rarity": "稀有",
+      "description": "战斗开始时，将2张恶作剧洗入敌方牌组"
+    },
+    {
+      "name": "学徒药水",
+      "rarity": "稀有",
+      "description": "回合开始时，获得1张未鉴定的药水"
+    },
+    {
+      "name": "守卫雕像",
+      "rarity": "稀有",
+      "description": "每回合都能无效敌方1张牌，持续3回合"
+    },
+    {
+      "name": "巨大化",
+      "rarity": "稀有",
+      "description": "你造成不低于10点的伤害时，将那个伤害增加I倍每次战斗触发1次"
+    },
+    {
+      "name": "废物利用",
+      "rarity": "稀有",
+      "description": "每在战斗中升级1张牌，获得2点护甲"
+    },
+    {
+      "name": "弱点分析",
+      "rarity": "稀有",
+      "description": "敌方的易伤不会在回合结束时消失。"
+    },
+    {
+      "name": "强效投掷",
+      "rarity": "稀有",
+      "description": "第1个回合，当你获得药水时，将其效果加倍"
+    },
+    {
+      "name": "强效调合",
+      "rarity": "稀有",
+      "description": "战斗开始时，获得强效*1（药水牌的效果加强）"
+    },
+    {
+      "name": "念力集中",
+      "rarity": "稀有",
+      "description": "当你使用原本消耗不低于5的咒术牌时，造成等同于原本消耗的穿刺伤害"
+    },
+    {
+      "name": "招募信徒",
+      "rarity": "稀有",
+      "description": "当你使用I张祷告牌时，将其I张临时复制也置入战场，其祷告回合数加倍"
+    },
+    {
+      "name": "拟态金属",
+      "rarity": "稀有",
+      "description": "使用效果装备1张牌时，额外装备1张复制"
+    },
+    {
+      "name": "斩钉截铁",
+      "rarity": "稀有",
+      "description": "从你的牌组中选择最多2张牌并删除它们"
+    },
+    {
+      "name": "早有准备",
+      "rarity": "稀有",
+      "description": "装备槽+1，回合开始额外抽1张牌，回合结束丢弃所有手牌"
+    },
+    {
+      "name": "显灵",
+      "rarity": "稀有",
+      "description": "每查看1张牌，获得【点法力"
+    },
+    {
+      "name": "欺诈空间",
+      "rarity": "稀有",
+      "description": "当你无效敌方卡牌时，50%几率获得那张牌的临时复制"
+    },
+    {
+      "name": "正义审判",
+      "rarity": "稀有",
+      "description": "每个回合结束时，造成等同于你本次战斗造成过的伤害的20%"
+    },
+    {
+      "name": "武器大师",
+      "rarity": "稀有",
+      "description": "装备槽+1。战斗开始时，将你装备槽中的所有装备的复制洗入牌组"
+    },
+    {
+      "name": "死亡凝视",
+      "rarity": "稀有",
+      "description": "回合结束时，本次战斗敌方咒术牌消耗+1"
+    },
+    {
+      "name": "滑槽",
+      "rarity": "稀有",
+      "description": "第1回合，卡牌造成的伤害加倍"
+    },
+    {
+      "name": "灵魂脱壳",
+      "rarity": "稀有",
+      "description": "生命值降低到1之后，每受到I点伤害，减少2点生命上限以代替。"
+    },
+    {
+      "name": "灵魂超度",
+      "rarity": "稀有",
+      "description": "回合开始时，敌方每有2点法力，吸取1点法力"
+    },
+    {
+      "name": "炸药车间",
+      "rarity": "稀有",
+      "description": "回合开始时，获得1张机械炸药"
+    },
+    {
+      "name": "玩具盒",
+      "rarity": "稀有",
+      "description": "回合开始以及回合结束时，装备效果额外触发1次"
+    },
+    {
+      "name": "瓶中小人",
+      "rarity": "稀有",
+      "description": "每累计4张牌被移除，获得I张随机牌"
+    },
+    {
+      "name": "生命契约",
+      "rarity": "稀有",
+      "description": "回合开始时，恢复已损失生命的20%，持续3回合"
+    },
+    {
+      "name": "神奇雕像",
+      "rarity": "稀有",
+      "description": "将你每次战斗使用的第1张牌的复制置入手牌"
+    },
+    {
+      "name": "神秘商人",
+      "rarity": "稀有",
+      "description": "每使用7张牌，获得I张随机的任意职业的牌"
+    },
+    {
+      "name": "突击",
+      "rarity": "稀有",
+      "description": "每次战斗使用的第1张攻击牌效果增加2倍"
+    },
+    {
+      "name": "绝对零度",
+      "rarity": "稀有",
+      "description": "回合结束时，消耗敌万5层寒冷，获得I个额外回合下次需求层数+5"
+    },
+    {
+      "name": "绽放",
+      "rarity": "稀有",
+      "description": "回合开始时，触发手牌的成长效果"
+    },
+    {
+      "name": "自然感应",
+      "rarity": "稀有",
+      "description": "回合开始时，从牌组抽法力消耗最高的牌"
+    },
+    {
+      "name": "许愿神灯",
+      "rarity": "稀有",
+      "description": "当你抽空牌组后，你的抽牌效果变为“获得1张临时的随机牌”"
+    },
+    {
+      "name": "诡计多端",
+      "rarity": "稀有",
+      "description": "每2个回合，获得1张临时的随机反制牌"
+    },
+    {
+      "name": "迷你擂台",
+      "rarity": "稀有",
+      "description": "获得的护甲翻倍"
+    },
+    {
+      "name": "随机应变",
+      "rarity": "稀有",
+      "description": "在战斗中生成卡牌时，使其消耗减半"
+    },
+    {
+      "name": "随风",
+      "rarity": "稀有",
+      "description": "战斗开始时，额外抽2张牌"
+    },
+    {
+      "name": "雷雨",
+      "rarity": "稀有",
+      "description": "回合开始时，你的手牌伤害+2"
+    },
+    {
+      "name": "魔力交叉",
+      "rarity": "稀有",
+      "description": "战斗开始时，将你当前的法力增加2倍"
+    },
+    {
+      "name": "魔术技巧",
+      "rarity": "稀有",
+      "description": "你的咒术牌消耗永久-1"
+    },
+    {
+      "name": "魔术迷雾",
+      "rarity": "稀有",
+      "description": "战斗开始时，敌方获得易伤*2"
+    },
+    {
+      "name": "麻木",
+      "rarity": "稀有",
+      "description": "受到所有伤害-1（穿刺伤害除外）"
+    },
+    {
+      "name": "龙卷风",
+      "rarity": "稀有",
+      "description": "每次获得的法力增加50%"
+    }
+  ]
+}

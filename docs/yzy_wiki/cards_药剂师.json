@@ -1,0 +1,562 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "回收装置",
+    "description": "移除，从携带的3张牌中选择1张，将其2张复制*洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "实验改良",
+    "description": "移除，获得2点强效每有1层强效消耗减少1",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "冥想",
+    "description": "抽2张牌将2张减速*洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "女巫坩埚",
+    "description": "你每有1张牌因为效果被移除造成2点穿刺伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "腐败",
+    "description": "移除，回收造成3点穿刺伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "玩火",
+    "description": "移除，获得1张燃烧药水III，抽I张牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "暗影突袭",
+    "description": "造成10点穿刺伤害恢复10%损失生命",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "提纯装置",
+    "description": "移除，获得1张效果加倍的随机牌*本次战斗，效果加倍的卡牌消耗变为0",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "贤者之石",
+    "description": "移除将你使用的下一张牌的复制*置入手牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "秘术仪",
+    "description": "每累计造成4点伤害获得1点生命上限",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "充电",
+    "description": "移除装备1张蓄电池造成1点雷属性伤害3次",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "风箱",
+    "description": "敌方使用牌时将额外触发1次烧伤伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "调合实验",
+    "description": "移除所有手牌获得等量随机牌最多获得4张",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "快速混合",
+    "description": "移除手牌消耗为1的咒术牌全部变为鸡尾酒",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "成功率0?",
+    "description": "移除，回收获得1张随机牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "治疗药",
+    "description": "恢复7点生命超出部分转换成护甲",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "变心",
+    "description": "随机获得敌方牌组中的2张牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "风筝实验",
+    "description": "造成3次1点雷属性伤害将3张闪电链接洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "能量金属",
+    "description": "移除，抽1张牌，本回合每使用1张咒术牌获得1点法力",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "鸡尾酒",
+    "description": "触发你携带的每种药水牌的效果",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "控制变量",
+    "description": "从牌组抽取两张相同名称的牌若无同名牌则改为抽1张牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "燃烧药水",
+    "description": "造成3点火属性伤害敌方获得3点烧伤",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "粘性药水",
+    "description": "造成3点伤害敌方获得3点黏着",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "反物质",
+    "description": "造成5点穿刺伤害所有反物质伤害+5",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "克隆",
+    "description": "移除，获得7点法力将手牌中所有咒术牌的复制*洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "翻腾",
+    "description": "移除，回收获得5点法力",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "魔药强效",
+    "description": "移除获得1点强效",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "稀释",
+    "description": "移除，获得手牌1张药水的1张复制获得6点法力",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "雷阵雨",
+    "description": "造成2点雷属性伤害每携带1张咒术牌额外造成1次1点雷属性伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "浓缩",
+    "description": "移除，手牌和牌组所有药水获得加倍",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "创世之力",
+    "description": "随机获得1张其他职业的牌额外获得其1张复制",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "多重感染",
+    "description": "敌方每有l种药物效果造成敌方药物效果总数半的穿刺伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "毒药桶",
+    "description": "回合开始时敌方获得2点中毒",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "闪电爆破",
+    "description": "造成6点雷属性伤害，本回合每造成过1次雷属性伤害，伤害+1",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "原始法则",
+    "description": "回合结束时造成等同于你生命上限10%的穿刺伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "化学狂暴",
+    "description": "移除，将3张魔药强效洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "连锁反应",
+    "description": "移除，抽2张牌将抽到的咒术牌加倍",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "雷暴药水",
+    "description": "回收造成4次1点雷属性伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "血瓶",
+    "description": "移除，获得15点生命上限，将4张饮血洗入牌组",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "冰冷药水",
+    "description": "造成3点水属性伤害敌方获得3点寒冷",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "暗影炼制",
+    "description": "移除，获得2张暗影药水III",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "健忘",
+    "description": "移除，获得5点护甲随机获得1张具有移除的牌*",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "强能水晶",
+    "description": "移除，升级手牌和牌组的所有牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "蓄电池",
+    "description": "当你使用咒术牌时造成1点雷属性伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "水银沙漏",
+    "description": "当你移除12张牌时移除水银沙漏获得-个额外回合",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "闪电链接",
+    "description": "造成3次1点雷属性伤害从牌组抽2张消耗为1的咒术牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "扑朔迷离",
+    "description": "移除，从牌组抽法力消耗为1，2，3的牌各一张",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "摇晃",
+    "description": "移除获得1点强效抽张牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "加护",
+    "description": "移除，抽张牌你接下来受到的3次伤害减半",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "备用口袋",
+    "description": "移除，从牌组使用所有药水牌(法力消耗照常",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "小石头",
+    "description": "移除造成1点伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "绝境反击",
+    "description": "造成自己已损失生命值一半的穿刺伤害",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "研磨",
+    "description": "移除，回收抽1张牌",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "暗影药水",
+    "description": "造成5点穿刺伤害吸取5点生命上限",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "对撞机",
+    "description": "当你连续使用同名牌时获得1张反物质每种名称的卡牌只能获得1张)",
+    "classes": [
+      "药剂师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "湮灭",
+    "description": "移除你牌组所有同名的牌，每移除1张造成5点伤害",
+    "classes": [
+      "药剂师"
+    ]
+  }
+]

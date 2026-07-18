@@ -1,0 +1,492 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "窥视未来",
+    "description": "抽张牌当前祷告牌计时加快1回合",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "复杂多变",
+    "description": "从牌组抽1张攻击牌咒术牌、法力牌",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "忏悔",
+    "description": "本次战斗你的回合结束时造成4点穿刺伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "缩小射线",
+    "description": "移除使敌方拥有的所有攻击牌降低1级",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "神圣画像",
+    "description": "每当你的祷告的回合计时减少1你获得1点忏悔",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "神之手",
+    "description": "随机触发2个效果:恢复15点生命，抽3张牌，造成15点穿刺伤害获得15点护甲",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "自然印记",
+    "description": "移除，抽2张牌本次战斗，你受到的元素伤害减半",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "复仇",
+    "description": "直到下个回合受到伤害的同时敌方也会受到同样的伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "攻击祈祷",
+    "description": "根据祈祷回合数造成伤害:4/7/10/13/16",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "末日灾祸",
+    "description": "移除，本次战斗的每个回合结束时祷告冷却加快1回合",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "短暂加护",
+    "description": "获得15点护甲下次你回合开始时失去它们",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "生命吸取",
+    "description": "吸取35点生命",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "魅惑",
+    "description": "查看敌方牌顶3张牌选择1张复制",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "背叛",
+    "description": "将这张牌和敌方牌组的2张牌交换位置",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "愤怒祈祷",
+    "description": "根据祈祷回合数造成火属性伤害:5/10/15/20/25",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "厄运祈祷",
+    "description": "移除，根据祈祷回合数让对方下个回合减少抽牌1/2/3/4/5",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "救赎之光",
+    "description": "移除，造成等同于你忏悔数量的穿刺伤害吸取等量生命",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "魔术怀表",
+    "description": "抽2张牌30%几率获得额外1回合(几率逐渐降低)",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "悔过祈祷",
+    "description": "获得3点忏悔3回合后触发忏悔效果",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "虔诚",
+    "description": "获得5点法力当前祷告牌计时加快1回合",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "福音",
+    "description": "移除所有祷告加速2回合生效的祷告牌回到你的手中",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "烛台",
+    "description": "每当你的祷告的回合计时减少1造成1点伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "神之眷顾",
+    "description": "抽张牌本次战斗，你的回合开始时恢复2点生命",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "天罚",
+    "description": "选择你携带的一张攻击牌5回合后释放5次",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "重生祈祷",
+    "description": "3回合后，将2张随机祷告牌置入战场",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "生命祈祷",
+    "description": "根据祈祷回合数恢复生命:3/6/9/12/15",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "光辉祈祷",
+    "description": "根据祈祷回合数获得法力:5/10/15/20/25",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "神圣权杖",
+    "description": "将携带的所有祷告牌的复制*置入战场(祷告回合最大)",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "祷告牌",
+    "name": "厄运缠身",
+    "description": "5回合后造成40点伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "头脑风暴",
+    "description": "抽3张牌",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "秘密研究",
+    "description": "移除，获得3点法力本次战斗每回合获得3点法力",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "忏悔录",
+    "description": "回合开始时受到2点穿刺伤害获得1张忏悔II*",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "苦修",
+    "description": "触发你的忏悔效果抽1张牌",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "生命护符",
+    "description": "在你的回合免受伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预测",
+    "description": "查看敌方牌顶3张牌选择获得其中1张",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "落石",
+    "description": "造成4+战斗回合数的伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "恶魔刀刃",
+    "description": "你的回合开始时对敌方造成等同于你当前等级的伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "最后的希望",
+    "description": "移除额外进行1回合然后自己生命变为1",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "黑暗曙光",
+    "description": "移除，恢复50%损失生命造成恢复量50%的穿刺伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "净化之光",
+    "description": "恢复15点生命超出部分会转化为对敌方造成的穿刺伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "圣盾",
+    "description": "获得8点护甲",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "祝福",
+    "description": "恢复15点生命超出部分转换成护甲",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "收缩",
+    "description": "使敌方失去一半的生命最高60点",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "生命护符",
+    "description": "在你的回合免受伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "神圣庇护",
+    "description": "移除直到下个回合免疫任何伤害",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "恶魔天平",
+    "description": "抉择:获得8点法力或自己抽2张牌",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "清算时刻",
+    "description": "造成伤害，等同于你上回合造成伤害的一半",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "悼唁",
+    "description": "当前祷告牌强度翻倍所有祷告回合数+3",
+    "classes": [
+      "修女"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "治愈",
+    "description": "恢复7点生命",
+    "classes": [
+      "修女"
+    ]
+  }
+]

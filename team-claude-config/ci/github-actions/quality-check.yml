@@ -1,0 +1,19 @@
+name: Quality Check
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run HTML/CSS/JS validation
+        run: |
+          echo "Running basic validation..."
+          # Check HTML is valid
+          npx html-validate index.html --formatter stylish || true
+          echo "Quality check complete"

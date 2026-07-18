@@ -1,0 +1,632 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "取舍",
+    "description": "抽2张牌然后丢弃1张手牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "出血",
+    "description": "敌方获得8点流血抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "欲望",
+    "description": "移除,抽张牌获得2金币",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "隐藏服",
+    "description": "10%几率闪避伤害这个效果闪避成功时抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "灵巧飞刀",
+    "description": "闪避成功时，造成6点雷属性伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "佣兵小队",
+    "description": "从3张随机牌*中选择1张获得",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "锯齿箭",
+    "description": "你造成的伤害+1",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "仓促治疗",
+    "description": "恢复4点生命抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "毒液",
+    "description": "敌方获得5点中毒",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "躲闪",
+    "description": "抽1张牌25%几率闪避伤害持续1回合",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "疾跑",
+    "description": "抽3张牌，行动力+3",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "箭袋",
+    "description": "回合开始时抽I张箭牌使其伤害+3",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "箭袋",
+    "description": "每造成3次物理伤害造成1点穿刺伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "割破钱袋",
+    "description": "移除，获得2金币造成6点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "急行",
+    "description": "闪避敌方下次伤害抽张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "毒伤",
+    "description": "敌方获得4点中毒抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "倍击弹弓",
+    "description": "你最后的手牌造成的伤害加倍",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "骨棒",
+    "description": "你将牌丢弃或移除时对敌方造成2点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "逃跑",
+    "description": "移除持续1回合免疫任何伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "飞踢",
+    "description": "造成1点伤害，抽1张牌如果是本回合使用的第一张牌，则伤害+9",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "极限闪避",
+    "description": "40%几率闪避伤害持续1回合敌方抽3张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "追击",
+    "description": "本回合每使用过1张行动牌，造成2点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "加速",
+    "description": "抽张牌，行动力+2",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "长弓",
+    "description": "每使用1张行动牌对敌方造成1点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "残影",
+    "description": "抽1张牌，行动力+1下个回合额外抽1张牌，获得1行动力",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "疯狂",
+    "description": "直到下回合每丢弃1张手牌造成5点穿刺伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "万箭齐发",
+    "description": "从牌组选择一张牌抽取其所有同名牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "磨砺",
+    "description": "选择移除1-3张手牌每移除1张行动力+1并抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "敏捷",
+    "description": "抽I张牌，行动力+3",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "熟能生巧",
+    "description": "移除，选择1张手牌本次战斗该牌的同名牌消耗为0",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "缴械",
+    "description": "获得敌方场上的1张装备牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "兴奋",
+    "description": "造成1点伤害2次抽I张牌，行动力+1",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "流血箭",
+    "description": "敌方获得16点流血",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂羁绊",
+    "description": "获得护甲*5如果这张牌被选择丢弃造成5点伤害获得这张牌的复制*",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预备路线",
+    "description": "抽张牌若这张牌因为其它效果被丢弃，抽2张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预备攻击",
+    "description": "造成2点穿刺伤害抽1张牌若因为其它效果被丢弃造成15穿刺伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "重型弩炮",
+    "description": "回合开始时丢弃所有手牌再抽等量牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "回旋镖",
+    "description": "造成5点伤害将这张牌放回牌组顶部并且本回合回旋镖伤害+10",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "密谋",
+    "description": "抽张牌并获得其复制*",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "长弓",
+    "description": "每使用1张行动牌对敌方造成1点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "感染",
+    "description": "敌方获得4点中毒",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "上膛",
+    "description": "下一张攻击牌额外触发2次",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "伺机待发",
+    "description": "移除，将2张佯攻*加入手牌佯攻:抽张牌)",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "精准打击",
+    "description": "造成5点伤害，自己每有1张手牌伤害+1",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "沉痛打击",
+    "description": "造成3点伤害失去手牌和行动力每失去1张手牌或1点行动力，伤害+3",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "致命匕首",
+    "description": "回合结束时消耗所有行动力每消耗1点，造成2点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "活力护符",
+    "description": "回合开始时行动力+2",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "绊倒",
+    "description": "敌方每使用1张牌会随机丢弃1张牌，持续1回合",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "禁言",
+    "description": "抽张牌无效敌方的下1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂冲击",
+    "description": "丢弃1张手牌，对敌方造成11点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "灵巧护符",
+    "description": "25%几率闪避伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "节约",
+    "description": "随机获得2张本回合弃掉的牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "以静制动",
+    "description": "移除，直到下个回合受到>3的伤害减少到3抽张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "窃取",
+    "description": "移除获得3金币",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "激励",
+    "description": "造成1点伤害2次抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "侧踢",
+    "description": "造成4点伤害敌方下个回合抽牌-1",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "模仿",
+    "description": "复制本回合已使用的1张行动牌的效果",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预备治疗",
+    "description": "恢复2点生命，抽1张牌若因为其它效果被丢弃恢复10点生命",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "幽灵之刃",
+    "description": "每额外抽1次牌对敌方造成1点伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "奇袭",
+    "description": "从敌方初始牌组中选择一张获得",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "致命伤",
+    "description": "抽1张牌，行动力+1敌方获得2点中毒",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "灵巧护符",
+    "description": "25%几率闪避伤害",
+    "classes": [
+      "游侠"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "暗器",
+    "description": "丢弃牌组顶部5张牌抽1张牌",
+    "classes": [
+      "游侠"
+    ]
+  }
+]

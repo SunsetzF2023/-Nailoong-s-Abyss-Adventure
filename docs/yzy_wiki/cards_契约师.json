@@ -1,0 +1,502 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "寒冷之审判",
+    "description": "移除，获得5点审判每有1点审判敌方获得1点寒冷",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "瘟疫之审判",
+    "description": "获得5点审判本次战斗，回合开始时获得2点审判",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "招魂水晶",
+    "description": "移除，汲取3点法力将3张招魂术洗入牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "魂飞魄散",
+    "description": "造成敌方牌组数量的穿刺伤害",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "恐惧低语",
+    "description": "获得5点法力将2张恐惧洗入敌方牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "生死逆转",
+    "description": "移除，对调你的当前生命和已损失生命",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "冥界引路人",
+    "description": "从3张随机牌中选择1张获得其效果翻倍",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "痛苦分担",
+    "description": "移除装备1个灵魂锁链",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "签订契约",
+    "description": "移除，抽1张牌可再使用1次",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "死亡怀表",
+    "description": "移除，抽2张牌10%几率获得10点审判",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂献祭",
+    "description": "移除，获得2张消耗生命的牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "无尽炼狱",
+    "description": "抽2张牌下回合少抽I张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "灵魂收割",
+    "description": "造成5点穿刺伤害若敌方没有法力则敌方失去一半生命最多失去60点)",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "虚无之审判",
+    "description": "获得5点审判无效敌方下1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "巨物恐惧症",
+    "description": "移除，抽2张牌将2张恐惧洗入敌方牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "能量吸收",
+    "description": "移除，本次战斗当你在自己回合失去生命时恢复1点生命",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "引魂术",
+    "description": "汲取5点法力",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "还魂术",
+    "description": "移除，随机获得2张被移除的牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "命运操控",
+    "description": "移除，接下来2回合你运气变好",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "冥火",
+    "description": "造成5点穿刺伤害随机1至5次",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "复仇怨魂",
+    "description": "造成等同于你本次战斗失去过的生命总量的伤害",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "恐惧障壁",
+    "description": "将2张恐惧洗入敌方牌组，直到下回合你受到伤害-2",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "死神视角",
+    "description": "移除，获得5点法力从牌组抽张消耗最低的咒术牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "选取灵魂",
+    "description": "移除，从3张咒术牌中选择1张，将2张复制洗入双方牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "能量流动",
+    "description": "获得5点法力汲取5点法力",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "死亡收割",
+    "description": "造成4点穿刺伤害1至3次",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "幽闭恐惧症",
+    "description": "将1至4张恐惧洗入敌方牌组无效敌方下1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂提取",
+    "description": "移除，查看敌方的牌你可以选择1张牌来永久替换掉这张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "招魂术",
+    "description": "汲取3点法力抽1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "猩红绽放",
+    "description": "移除，装备1张冥界花将此牌的复制洗入牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "灵魂榨取",
+    "description": "汲取7点法力30%几率从敌方牌组获得1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂宝盒",
+    "description": "移除，抽取消耗为2,4,6的牌各一张",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "孤注一掷",
+    "description": "获得1至3张随机牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "炼狱之审判",
+    "description": "获得5点审判抽1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "摆渡",
+    "description": "造成5点穿刺伤害若敌方没有法力则你抽2张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "斜掠",
+    "description": "移除，将所有手牌洗入牌组底部抽洗入数量+1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "灵魂凝固",
+    "description": "移除，造成5点穿刺伤害无效敌方的下1张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "死神之手",
+    "description": "依次50%几率触发:行动力+2，抽2张牌汲取6点法力",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "灵魂冻结",
+    "description": "移除无效敌方的下2张牌",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "消逝",
+    "description": "吸取敌方6点生命汲取6点法力",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "大难临头",
+    "description": "获得2张随机审判牌*",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "溃散",
+    "description": "造成8点穿刺伤害将2张恐惧洗入敌方牌组",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "危险契约",
+    "description": "将你的生命值变为1本回合你造成的伤害翻倍，并吸取10%生命",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "通灵术",
+    "description": "移除，若敌方没有法力则手牌所有咒术牌消耗+2且效果翻倍",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "暗中窥视",
+    "description": "抽2张牌你失去生命时，手中的此牌消耗减少",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "能量同化",
+    "description": "移除，本次战斗当你在自己回合失去生命时恢复2点生命",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "阴云密布",
+    "description": "获得5点法力获得5点审判",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "恐惧来袭",
+    "description": "将2张恐惧洗入敌方牌组，本次战斗敌方的咒术牌消耗+1",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "死神硬币",
+    "description": "移除，获得1金币直到你下个回合开始你运气变好",
+    "classes": [
+      "契约师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "血色之审判",
+    "description": "移除，获得5点审判每有4点审判吸取敌方1点生命",
+    "classes": [
+      "契约师"
+    ]
+  }
+]

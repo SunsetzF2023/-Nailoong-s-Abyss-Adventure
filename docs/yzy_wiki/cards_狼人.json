@@ -1,0 +1,792 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "刺伤",
+    "description": "移除造成12点穿刺伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "迷失方向",
+    "description": "当敌方使用行动牌时:将其无效并获得其效果",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "炸弹",
+    "description": "造成30点火属性伤害将这张牌永久移出游戏",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "专注",
+    "description": "抽2张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "恢复理智",
+    "description": "移除，抽张牌失去所有狂怒获得等量行动力",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "突进",
+    "description": "移除，抉择:抽2张牌或行动力+3",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "横扫",
+    "description": "所有手牌变为和最左边的手牌一样",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "苦战",
+    "description": "手牌中的所有攻击牌的复制*洗入牌组抽张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "绕后",
+    "description": "移除，丢弃所有手牌并抽相同数量+2张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "疾步夜行",
+    "description": "移除从牌组使用2张攻击牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "披荆斩棘",
+    "description": "造成4点伤害从牌组使用1张攻击牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "狼之怒火",
+    "description": "移除，你携带的牌等级之和每有2点造成1点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "狼人血脉",
+    "description": "造成2点伤害获得2点狂怒",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "锐利目光",
+    "description": "敌方失去最多3点行动力，我方获得等量行动力",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成6点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "恐惧之咬",
+    "description": "移除，造成4点伤害敌方获得弱化1回合",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "敏锐嗅觉",
+    "description": "移除从牌组选择1张牌加入手牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "圆月的召唤",
+    "description": "移除获得3点狂怒",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "威慑",
+    "description": "移除，无效敌方接下来使用的2张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "终极形态",
+    "description": "造成1次3点伤害吸取等量生命这张牌不会变化)",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "强袭",
+    "description": "移除，本次战斗当你使用行动牌时从牌组使用1张攻击牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "虚晃",
+    "description": "移除，选择手牌的1张攻击牌，将其4张复制*洗入牌组",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "品鉴",
+    "description": "移除，查看3张随机牌你可以选择一张永久获得(剩余3次机会)",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "特殊牌",
+    "name": "商品订单",
+    "description": "购买此牌时，刷新商品",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "速度之靴",
+    "description": "你的回合开始时抽张牌，行动力+1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "恶魔手镜",
+    "description": "回合开始时将1张恶作剧洗入敌方牌组",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "退缩",
+    "description": "敌方使用伤害牌时:将其无效，抽张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "月之轮回",
+    "description": "抉择:获得2点狂怒上限或获得4点狂怒",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "狼图腾",
+    "description": "回合开始时移除获得2点狂怒上限抽张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "潜伏",
+    "description": "移除，狂怒上限翻倍",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "无中生有",
+    "description": "移除获得2张随机牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "独行",
+    "description": "移除，抽1张牌获得1点狂怒上限",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "饥饿",
+    "description": "移除，复制所有被移除的攻击牌并洗入牌组",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "迷失森林",
+    "description": "获得2张随机攻击牌*",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "狼之咆哮",
+    "description": "移除，抉择:敌方无法使用攻击牌/行动牌/咒术牌，持续2回合",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "卡片速递",
+    "description": "移除抽牌直到达到存牌上限",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "还击",
+    "description": "敌方使用攻击牌时将其无效，对敌方造成2伤害，抽1张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "回忆",
+    "description": "移除从被移除的牌中选择一张加入手牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "暴躁",
+    "description": "查看自己牌组3张牌选择1张获得复制*",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "咬碎",
+    "description": "造成6点伤害获得6点护甲",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "共鸣",
+    "description": "敌方使用攻击/行动/咒术牌时:将其无效并获得其效果",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "躁动",
+    "description": "移除抽2张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "嗒啦啦噗噜噜",
+    "description": "移除，抉择:探索/战斗技能冷却-1。每场战斗只能生效1次",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "速度之靴",
+    "description": "你的回合开始时抽张牌，行动力+1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "野性咆哮",
+    "description": "将手牌变为随机牌每变化一张获得4点护甲",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "狂奔",
+    "description": "造成5点伤害若本回合使用过2张行动牌，则行动力+2",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "分岔路口",
+    "description": "移除，抉择:复制最左边的手牌或复制最右边的手牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "危急时刻",
+    "description": "仅在本回合当你使用行动牌时获得1张随机攻击牌*",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "月光",
+    "description": "移除，本次战斗每当你使用行动牌获得1点狂怒",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "亢奋",
+    "description": "移除，获得4点护甲将手牌和牌组所有行动牌的消耗降到1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "伤口自愈",
+    "description": "移除，恢复3点生命本次战斗，每使用1张行动牌，恢复1点生命",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "力量增幅",
+    "description": "移除，抽1张牌本次战斗行动力+1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "偏执",
+    "description": "移除本次战斗你的抉择效果会同时触发",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "异变",
+    "description": "造成4点穿刺伤害最左边的攻击牌变为此牌，并且下次伤害+]",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "无尽爪击",
+    "description": "移除，造成4点穿刺伤害若牌组没有无尽爪击则洗入张无尽爪击",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "狼群呼唤",
+    "description": "重新触发所有被移除的攻击牌的效果",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "斜掠爪击",
+    "description": "移除，造成4点伤害从牌组使用另1张攻击牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "普通攻击",
+    "description": "造成5点伤害",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "狼之怒火",
+    "description": "移除，造成9点伤害每有一张攻击牌被移除伤害+1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "掠食",
+    "description": "失去所有行动力获得双倍狂怒",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "逃避",
+    "description": "移除失去所有行动力获得5倍的护甲",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "魅影",
+    "description": "移除，获得最左边手牌的2张复制",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "迷幻",
+    "description": "移除，抽张牌敌方失去所有的法力",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "肌肉记忆",
+    "description": "造成7点伤害这张牌变为其他卡牌时行动力+2并抽2张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "压抑本能",
+    "description": "移除移除手牌所有攻击牌每移除1张行动力+1并抽1张牌",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "体温上升",
+    "description": "获得4点狂怒获得4点护甲",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "伐木斧",
+    "description": "回合开始时获得1张随机攻击牌*",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "耐力头巾",
+    "description": "每使用3张行动牌下回合行动力+1",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "超强耐力",
+    "description": "移除，行动力+3",
+    "classes": [
+      "狼人"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "记忆破碎",
+    "description": "移除选择并移除1张手牌获得其2张复制*",
+    "classes": [
+      "狼人"
+    ]
+  }
+]

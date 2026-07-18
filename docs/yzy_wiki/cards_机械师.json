@@ -1,0 +1,702 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "清除威胁",
+    "description": "造成4点穿刺伤害移除敌方场上所有的牌每移除1张，造成4点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "组装站",
+    "description": "获得5点护甲随机获得2张组装牌组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "爆裂装甲",
+    "description": "失去所有护甲造成2倍伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械操控",
+    "description": "移除，你每拥有10张牌抽1张牌并且行动力+1",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "维修手臂",
+    "description": "移除，获得5点护甲下回合额外抽张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "能量轰炸",
+    "description": "行动力+1，耗尽造成3点伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "修理扳手",
+    "description": "获得5点护甲升级你的手牌2次",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "升级改造",
+    "description": "升级你拥有的牌溢出的升级转化为等量护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "充能炮",
+    "description": "造成20点穿刺伤害使用后变回1级并且升级上限+1",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "抓钩",
+    "description": "移除获得你本回合使用的上一张行动牌的复制",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "升级齿轮",
+    "description": "回合开始时升级你的手牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "瓦解",
+    "description": "造成3点穿刺伤害3次随机移除敌方3张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械拷贝",
+    "description": "移除，选择1张手牌下回合开始时获得张复制",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "钻头",
+    "description": "你每失去1点行动力造成1点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "金属音",
+    "description": "移除造成4点穿刺伤害敌方获得1点易伤",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "防御要塞",
+    "description": "造成2点穿刺伤害3次获得等同于伤害值护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "设计图纸",
+    "description": "移除，抽2张牌下回合额外抽I张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "防御火炮",
+    "description": "当你获得护甲时造成2点伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "炸药狂热",
+    "description": "行动力+1，耗尽:下回合造成10点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "弹药装填",
+    "description": "抽1张行动牌将2张随机攻击牌洗入牌组",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械传动",
+    "description": "移除，行动力+1，耗尽触发你携带卡牌的所有其他耗尽效果",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "超大功率",
+    "description": "移除本次战斗行动力+2",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "火箭推进器",
+    "description": "造成12点伤害使用牌组顶部5张牌中的所有攻击牌组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "机械炸药",
+    "description": "移除，下回合开始时造成14点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "能量积蓄",
+    "description": "造成7点雷属性伤害下回合行动力+2",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "干扰机器人",
+    "description": "回合开始时敌方获得l点易伤",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "弹幕射击",
+    "description": "使用牌组顶部3张牌中的所有攻击牌并将它们的复制洗入牌组",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "烟雾弹",
+    "description": "移除，抽1张牌直到下回合受到伤害-3",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "包罗万象",
+    "description": "移除，将5张随机牌洗入牌组，抽2张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "召唤机甲",
+    "description": "移除，获得5点护甲触发携带的牌组中所有获得护甲的效果",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "机械刃弩",
+    "description": "造成7点穿刺伤害随机移除敌方2张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械鼹鼠",
+    "description": "移除造成12点穿刺伤害获得此牌的复制组装:移除1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "终极粉碎",
+    "description": "移除，行动力+1，耗尽随机移除敌方1张牌造成3点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械熊",
+    "description": "移除，抽2张行动牌将其消耗变为0组装:获得1次护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械信使",
+    "description": "移除，抽2张牌组装:移除1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "自我修复",
+    "description": "移除，重新获得本次战斗失去过的所有护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "终极改造",
+    "description": "升级你拥有的牌2次溢出的升级转化为2点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械兔",
+    "description": "造成6点穿刺伤害你每拥有1张组装牌伤害+3组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "发电机",
+    "description": "回合开始时本次战斗行动力+1",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "镜像",
+    "description": "移除获得最左边手牌的复制",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "炸药飞艇",
+    "description": "抽1张牌获得1张2级机械炸药组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "钢铁之躯",
+    "description": "移除，行动力+1耗尽:获得5点护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "反射护盾",
+    "description": "获得5点护甲使用牌组顶部3张牌中的所有攻击牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "吞噬兽",
+    "description": "你或者敌方的卡牌被移除时造成2点穿刺伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "限制解除",
+    "description": "下回合你造成的伤害翻倍",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "烧焦",
+    "description": "敌方获得2点易伤自己获得1点易伤",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "增殖弹",
+    "description": "造成6点伤害从牌组使用1张攻击牌将此牌1级的复制洗入牌组",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械重碾",
+    "description": "造成6点伤害你拥有卡牌的数量每比敌方多1张伤害+2",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "耐力补给",
+    "description": "移除行动力+3",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械手臂",
+    "description": "移除，获得5点护甲本次战斗行动力+1本次战斗抽牌数+1组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "能量释放",
+    "description": "造成4点雷属性伤害获得1点行动力",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "机械犬",
+    "description": "移除，获得5点护甲获得1张随机牌组装:使用1张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "电流喷射",
+    "description": "行动力+1，耗尽造成5点雷属性伤害",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "弱点暴露",
+    "description": "敌方获得2点易伤",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "能量冲击",
+    "description": "造成6点雷属性伤害本次战斗每失去过1点行动力伤害+1",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "紧张感",
+    "description": "所有下回合将要生效的效果翻倍",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "弱点侦查机",
+    "description": "当敌方获得易伤时抽张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "凝视",
+    "description": "敌方使用攻击牌时:将其无效敌方获得2点易伤",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "反冲",
+    "description": "移除敌方使用行动/咒术牌时:那张牌返回手牌，敌方失去行动力和法力",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "应急干粮",
+    "description": "移除，获得2点行动力失去所有行动力时从牌组获得这张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "组装工具",
+    "description": "回合开始时抽张行动牌使其消耗变为0",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "超速",
+    "description": "抽张牌行动力+5",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "引爆",
+    "description": "移除，抽张牌立即触发所有下回合将要生效效果",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "吸尘器",
+    "description": "敌方的卡牌被移除时50%几率获得1张复制*",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "换挡",
+    "description": "移除本次战斗行动力+1",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "腐蚀药水",
+    "description": "敌方获得1点易伤抽张牌",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "能量存储",
+    "description": "失去最多3点行动力下回合获得双倍行动力",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "扰乱",
+    "description": "移除，敌方获得1点易伤下回合敌方的易伤不会消失",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "钢筋铁甲",
+    "description": "移除使你的护甲翻倍获得6点护甲",
+    "classes": [
+      "机械师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "炸药研发",
+    "description": "获得2张机械炸药下回合获得2张机械炸药",
+    "classes": [
+      "机械师"
+    ]
+  }
+]

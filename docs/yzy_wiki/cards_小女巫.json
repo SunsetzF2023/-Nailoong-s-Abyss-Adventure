@@ -1,0 +1,862 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "飓风",
+    "description": "消耗并造成剩余法力*1的雷属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "战斗法杖",
+    "description": "当你使用攻击牌时获得2点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "记忆增幅",
+    "description": "移除，将本回合使用的下张非装备牌的2张复制*洗入牌组",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "灵感烟斗",
+    "description": "每使用5张咒术牌获得1张随机咒术牌*",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "痛苦打击",
+    "description": "造成6点伤害获得6点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "火苗",
+    "description": "造成2点火属性伤害本次战斗，你造成的火属性伤害+2",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "千刀万剐",
+    "description": "造成1点伤害重复5次",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "冰盾",
+    "description": "获得6点护甲敌方获得6点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "大雾",
+    "description": "40%几率闪避伤害持续1回合无效敌方下1张牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "咒语强化",
+    "description": "当前回合的下个咒术牌效果额外触发一次",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "凝固",
+    "description": "敌方下个回合抽牌-1并且获得3点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "寒流",
+    "description": "造成6点水属性伤害寒冷状态伤害加倍敌方获得3点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火灾",
+    "description": "造成20点火属性伤害下回合再造成20点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "巫术转移",
+    "description": "移除无效敌方的下张牌下回合额外抽I张牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "法力风暴",
+    "description": "造成10点雷属性伤害若有至少40点法力，则扣除40点法力，额外进行1回合",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "雷鸣",
+    "description": "造成5点雷属性伤害下个咒术牌无消耗",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "咒语突破",
+    "description": "手牌中所有咒术牌全部变为临时牌但是效果翻倍",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火刑",
+    "description": "获得2张炎爆术*",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法师警戒",
+    "description": "获得5点法力受到的伤害-1持续1回合",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "突发奇想",
+    "description": "查看4张随机牌，选择1张将其3张复制*洗入牌组",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法术预言",
+    "description": "获得5点法力在你的牌组中抽取1张法力牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "酸性喷雾",
+    "description": "敌方获得4点中毒",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "法力提取",
+    "description": "造成6点穿刺伤害敌方如果直接死亡自己永久获得1点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力烈焰",
+    "description": "获得5点法力造成5点火属性伤害造成火属性伤害+1",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "邪恶水晶",
+    "description": "敌方获得3点易伤",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "枯萎",
+    "description": "敌方中毒总量翻倍并获得6点中毒",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "炙热斗篷",
+    "description": "敌方使用攻击牌时对敌方造成2点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火山喷发",
+    "description": "每携带1张消耗为奇数的咒术牌造成1次4点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "魔力法杖",
+    "description": "当你获得法力时每获得2点法力造成1点伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "着魔",
+    "description": "移除，抽1张牌获得9点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "酸性炸弹",
+    "description": "敌方获得7点中毒",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "冰霜新星",
+    "description": "移除敌方获得20点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "恶魔头骨",
+    "description": "每回合抵挡1次8点以上的伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "致死霜冻",
+    "description": "造成20点水属性伤害(寒冷状态伤害加倍敌方获得5点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "特殊牌",
+    "name": "卡牌包",
+    "description": "购买这张牌时增加3张随机卡牌至你的牌组",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "法力翡翠",
+    "description": "当你使用咒术牌时抽1张牌C-回合至多抽3张",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "冰霜护符",
+    "description": "回合开始时获得3点法力敌方获得3点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "毒爆",
+    "description": "立即触发2次敌方的中毒的效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "女巫之书",
+    "description": "你的回合开始时从牌组中抽取1张咒术牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力护盾",
+    "description": "移除，获得4点法力直到下回合，每受到2点伤害，消耗1法力来抵消",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "魔力法杖",
+    "description": "当你获得法力时每获得2点法力造成1点伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "咒语吞噬",
+    "description": "选择并移除牌组中最多3张牌，若移除了咒术牌，触发其效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "移动施法",
+    "description": "获得7点法力行动力+2",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "风之石",
+    "description": "造成4点雷属性伤害从牌组抽1张咒术牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力冰霜",
+    "description": "获得5点法力造成5点水属性伤害敌方获得5点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "传送门",
+    "description": "移除，抽2张牌如果是咒术牌则将其法力消耗变为0",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "回音",
+    "description": "移除，回合结束时获得本回合使用的每种咒术牌的复制*",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力沉淀",
+    "description": "移除，抽1张牌下次卡牌造成伤害时恢复等量法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "暴风雪",
+    "description": "造成12点水属性伤害寒冷状态伤害加倍敌方获得4点寒冷",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预言",
+    "description": "从牌组中选1张牌加入手牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "海潮汹涌",
+    "description": "每携带1张消耗为偶数的咒术牌获得4点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "毒性蔓延",
+    "description": "敌方每有1点中毒便获得1点寒冷然后敌方获得3点中毒",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "治疗药膏",
+    "description": "获得5点法力恢复5点生命",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "法术塑盾",
+    "description": "移除本次战斗你消耗的法力将转化为护甲",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "女巫之书",
+    "description": "你的回合开始时从牌组中抽取1张咒术牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力之潮",
+    "description": "获得12点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "隐藏",
+    "description": "移除获得物理免疫持续1回合",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力膨胀",
+    "description": "获得5点法力且本回合下1张咒术牌额外增加1次效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "催眠术",
+    "description": "移除对方失去所有行动力每失去1点你抽1张牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "智慧",
+    "description": "获得5点法力抽1张牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力源泉",
+    "description": "这回合法力消耗减少5点",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火焰束缚",
+    "description": "造成3点火属性伤害本次战斗，你造成的火属性伤害+3",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "饱食",
+    "description": "使当前法力翻倍至多增加20点)",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "能量饮料",
+    "description": "移除获得25点法力",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火球",
+    "description": "造成18点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力结界",
+    "description": "获得5点法力无效敌方的下1张牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "灵感",
+    "description": "获得5点法力然后在你的牌组中抽取1张咒术牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "火把",
+    "description": "当你造成物理伤害时造成1点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力贯穿",
+    "description": "获得5点法力造成1点火属性伤害3次",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "钻研术",
+    "description": "抽1张牌并造成10点伤害若手牌卡牌类型均不同则重复这个效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "炎爆术",
+    "description": "造成30点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "惊奇卷轴",
+    "description": "获得5点法力获得1张随机咒术牌*",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "魔术飞刀",
+    "description": "触发你携带的随机2张攻击牌的效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火焰冲击",
+    "description": "造成10点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "挥舞法杖",
+    "description": "抽1张法力牌随机获得你携带的1张法力消耗不低于5的咒术牌的复制*",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "次元魔法",
+    "description": "移除所有手牌抽移除数量的牌触发移除的咒术牌的效果",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "执念恶灵",
+    "description": "移除对敌方造成10点穿刺伤害下回合开始时重新获得",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "雷云",
+    "description": "造成5点雷属性伤害每剩余1点法力，额外增加1点雷属性伤害(最多50点)",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火墙",
+    "description": "直到下个回合当敌方使用攻击牌时受到2点火属性伤害",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "转啊转",
+    "description": "回合结束前，每使用1张行动牌，下一张咒术牌效果翻倍",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "灾难",
+    "description": "造成35点水属性伤害破坏敌方所有装备牌与祷告牌",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "空间撕裂",
+    "description": "从3张其他职业的咒术牌*中选择1张获得其效果加倍",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "隐形斗篷",
+    "description": "敌方每回合使用的第1张牌无效(无法叠加)",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "快速施法",
+    "description": "本次战斗法力消耗-1",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "燃烧果实",
+    "description": "回合开始时获得1张火球、",
+    "classes": [
+      "小女巫"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "水晶球",
+    "description": "抽张牌并获得其复制*",
+    "classes": [
+      "小女巫"
+    ]
+  }
+]

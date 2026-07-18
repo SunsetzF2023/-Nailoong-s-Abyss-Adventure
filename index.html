@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>勇者牌局 — 回合制卡牌Roguelike</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0d1117;--bg2:#161b22;--bg3:#1c2128;
+  --green:#39d353;--green-dim:#1a4a23;--green-t:#7ee787;
+  --border:#30363d;--text:#e6edf3;--dim:#8b949e;
+  --amber:#d29922;--amber-dim:#3d2b00;--red:#f85149;--red-dim:#621c1c;
+  --blue:#29b6f6;--purple:#ab47bc;--teal:#2ea58c;--teal-t:#3ecfb0;
+  --mono:'JetBrains Mono','Fira Code','Courier New',monospace;
+}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--mono);overflow:hidden}
+#app{height:100vh;display:flex;flex-direction:column}
+
+/* Shared */
+.btn{padding:8px 20px;border:1px solid var(--border);border-radius:4px;background:var(--bg2);color:var(--text);font-family:var(--mono);font-size:12px;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--green);color:var(--green-t)}
+.btn.primary{border-color:var(--green-dim);color:var(--green-t)}
+.btn.primary:hover{background:var(--green-dim)}
+.btn.danger{border-color:var(--red-dim);color:var(--red)}
+.screen{display:none;height:100%;flex-direction:column;overflow-y:auto;padding:20px}
+.screen.active{display:flex}
+
+/* Toast */
+#toast{position:fixed;top:20px;right:20px;padding:8px 16px;background:var(--bg2);border:1px solid var(--green);border-radius:4px;color:var(--green-t);font-size:12px;z-index:999;opacity:0;transition:opacity .3s;pointer-events:none}
+#toast.show{opacity:1}
+
+/* Title Screen */
+#screen-title{align-items:center;justify-content:center;gap:24px}
+.title-logo{font-size:32px;color:var(--green-t);letter-spacing:.1em;text-align:center}
+.title-sub{font-size:13px;color:var(--dim);text-align:center}
+.title-btns{display:flex;gap:12px;margin-top:16px}
+
+/* Top bar */
+.topbar{display:flex;gap:20px;padding:8px 0;border-bottom:1px solid var(--border);flex-shrink:0;align-items:center}
+.stat{font-size:13px;color:var(--text)}
+.hp-bar{flex:1;height:10px;background:var(--bg2);border-radius:5px;overflow:hidden;max-width:200px}
+.hp-fill{height:100%;border-radius:5px;transition:width .3s}
+.hp-fill.player{background:var(--green)}
+.hp-fill.enemy{background:var(--red)}
+
+/* Map */
+.map-area{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+.map-title{font-size:16px;color:var(--teal-t);letter-spacing:.05em}
+.node-list{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.node{width:110px;height:110px;border:2px solid;border-radius:8px;background:var(--bg2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:all .2s}
+.node:hover{transform:translateY(-4px);box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.node-icon{font-size:32px}
+.node-label{font-size:11px;color:var(--text)}
+.node-sub{font-size:9px;color:var(--dim);text-align:center}
+
+/* Battle */
+.enemy-area{padding:12px;background:rgba(248,81,73,.06);border:1px solid var(--red-dim);border-radius:6px;margin-bottom:8px}
+.enemy-info{display:flex;align-items:center;gap:12px}
+.enemy-name{font-size:16px;color:var(--red);font-weight:bold;min-width:120px}
+.player-area{padding:8px 12px;background:rgba(57,211,83,.06);border:1px solid var(--green-dim);border-radius:6px;margin-bottom:8px}
+.player-info{display:flex;align-items:center;gap:12px;font-size:12px}
+.status-list{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.status{padding:2px 8px;border-radius:3px;font-size:10px}
+.status.shield{background:var(--blue);color:#fff}
+.status.str{background:var(--green-dim);color:var(--green-t)}
+.status.weak{background:var(--amber);color:#000}
+.status.vul{background:var(--red);color:#fff}
+.status.poison{background:#4caf50;color:#fff}
+.status.burn{background:#ff5722;color:#fff}
+.intent-box{padding:6px 10px;background:var(--bg2);border:1px solid var(--border);border-radius:4px;font-size:11px;color:var(--amber);margin-top:6px}
+
+/* Hand */
+.hand-area{flex:1;display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;align-content:flex-start;justify-content:center;overflow-y:auto}
+.card{width:115px;min-height:95px;padding:10px;border-radius:6px;background:var(--bg2);border:2px solid var(--border);cursor:pointer;transition:all .15s;display:flex;flex-direction:column;gap:4px;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.card.attack{border-color:#e53935}
+.card.defense{border-color:#29b6f6}
+.card.skill{border-color:#ab47bc}
+.card.equip{border-color:#ffb300}
+.card.disabled{opacity:.35;cursor:not-allowed;filter:grayscale(.5)}
+.card-cost{position:absolute;top:5px;right:8px;font-size:15px;color:var(--blue);font-weight:bold}
+.card-name{font-size:12px;color:var(--text);font-weight:bold}
+.card-type{font-size:10px;color:var(--dim)}
+.card-star{font-size:10px;color:var(--amber)}
+.card-desc{font-size:9px;color:var(--dim);line-height:1.4}
+
+/* Actions */
+.actions{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--border);justify-content:space-between;flex-shrink:0}
+.equip-bar{display:flex;gap:6px;flex-wrap:wrap}
+.equip-chip{background:var(--bg3);border:1px solid var(--amber-dim);border-radius:3px;padding:3px 8px;font-size:10px;color:var(--amber)}
+.log{max-height:80px;overflow-y:auto;font-size:10px;color:var(--dim);border-top:1px solid var(--border);padding:6px 0;flex-shrink:0;line-height:1.6}
+
+/* Reward */
+.reward-title{font-size:18px;color:var(--green-t);text-align:center;margin-bottom:16px}
+.reward-cards{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.reward-card{width:140px;padding:16px;border-radius:8px;background:var(--bg2);border:2px solid var(--green-dim);cursor:pointer;text-align:center;transition:all .2s;display:flex;flex-direction:column;gap:8px}
+.reward-card:hover{transform:translateY(-4px);border-color:var(--green-t);box-shadow:0 4px 16px rgba(0,0,0,.4)}
+
+/* Shop */
+.shop-title{font-size:16px;color:var(--amber);text-align:center;margin:16px 0}
+.shop-list{display:flex;flex-direction:column;gap:8px}
+.shop-item{display:flex;align-items:center;justify-content:space-between;padding:12px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;cursor:pointer;transition:all .15s}
+.shop-item:hover{border-color:var(--amber)}
+.shop-item.disabled{opacity:.35;cursor:not-allowed}
+.shop-price{font-size:13px;color:var(--amber);font-weight:bold}
+
+/* Talent */
+.talent-list{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.talent-card{width:180px;padding:20px;border-radius:8px;background:var(--bg2);border:2px solid var(--border);cursor:pointer;text-align:center;transition:all .2s}
+.talent-card:hover{transform:translateY(-4px);border-color:var(--green-t);box-shadow:0 4px 20px rgba(0,0,0,.4)}
+.talent-name{font-size:18px;margin-bottom:8px}
+.talent-desc{font-size:11px;color:var(--dim);line-height:1.5}
+
+/* Relic */
+.relic-chip{background:var(--bg2);border:1px solid var(--amber);border-radius:3px;padding:3px 8px;font-size:10px;color:var(--amber)}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="toast"></div>
+
+  <!-- Title -->
+  <div class="screen active" id="screen-title">
+    <div class="title-logo">⚔ 勇者牌局</div>
+    <div class="title-sub">回合制卡牌 Roguelike · 战士篇</div>
+    <div class="title-btns">
+      <button class="btn primary" onclick="startGame()">新局开始</button>
+      <button class="btn" onclick="showHelp()">玩法说明</button>
+    </div>
+  </div>
+
+  <!-- Talent -->
+  <div class="screen" id="screen-talent"></div>
+
+  <!-- Map -->
+  <div class="screen" id="screen-map"></div>
+
+  <!-- Battle -->
+  <div class="screen" id="screen-battle"></div>
+
+  <!-- Reward -->
+  <div class="screen" id="screen-reward"></div>
+
+  <!-- Shop -->
+  <div class="screen" id="screen-shop"></div>
+
+  <!-- Victory -->
+  <div class="screen" id="screen-victory"></div>
+
+  <!-- Game Over -->
+  <div class="screen" id="screen-gameover"></div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════
+// 卡牌数据
+// ═══════════════════════════════════════════
+const CARDS = {
+  strike: {id:'strike',name:'斩击',type:'attack',cost:1,desc:'造成 {v} 点伤害',vals:[6,8,10]},
+  heavy_strike: {id:'heavy_strike',name:'重击',type:'attack',cost:2,desc:'造成 {v} 点伤害',vals:[10,14,18]},
+  cleave: {id:'cleave',name:'顺劈斩',type:'attack',cost:2,desc:'造成 {v} 点伤害',vals:[8,11,14]},
+  slam: {id:'slam',name:'猛击',type:'attack',cost:1,desc:'造成 {v} 伤害 + 1层易伤',vals:[4,6,8]},
+  execute: {id:'execute',name:'处决',type:'attack',cost:3,desc:'造成 {v} 伤害，HP<50%翻倍',vals:[15,20,25]},
+  rage_strike: {id:'rage_strike',name:'怒击',type:'attack',cost:1,desc:'造成 {v} 伤害，连击+3',vals:[5,7,9]},
+  frenzy: {id:'frenzy',name:'狂乱斩',type:'attack',cost:2,desc:'造成 {v} 伤害 ×3',vals:[3,4,5]},
+  mortal_strike: {id:'mortal_strike',name:'致命一击',type:'attack',cost:2,desc:'造成 {v} 伤害，下回合力量+2',vals:[7,10,13]},
+  defend: {id:'defend',name:'格挡',type:'defense',cost:1,desc:'获得 {v} 点护盾',vals:[5,7,9]},
+  iron_wall: {id:'iron_wall',name:'钢铁之壁',type:'defense',cost:2,desc:'获得 {v} 点护盾',vals:[10,14,18]},
+  counter: {id:'counter',name:'反击',type:'defense',cost:1,desc:'获得 {v} 护盾 + 反弹3伤害',vals:[4,6,8]},
+  shield_bash: {id:'shield_bash',name:'盾击',type:'defense',cost:2,desc:'获得 {v} 护盾，造成盾值50%伤害',vals:[6,8,10]},
+  hold_firm: {id:'hold_firm',name:'坚守',type:'defense',cost:1,desc:'获得 {v} 护盾 + 抽1牌',vals:[3,5,7]},
+  unyielding: {id:'unyielding',name:'不屈',type:'defense',cost:3,desc:'获得 {v} 护盾，HP<50%翻倍',vals:[8,11,14]},
+  battle_cry: {id:'battle_cry',name:'战吼',type:'skill',cost:1,desc:'本回合力量 +{v}',vals:[3,4,5]},
+  charge: {id:'charge',name:'冲锋',type:'skill',cost:1,desc:'抽 {v} 张牌',vals:[2,3,3]},
+  intimidate: {id:'intimidate',name:'威压',type:'skill',cost:1,desc:'施加 {v} 层虚弱',vals:[2,3,4]},
+  armor_break: {id:'armor_break',name:'破甲',type:'skill',cost:1,desc:'施加 {v} 层易伤',vals:[2,3,4]},
+  battle_frenzy: {id:'battle_frenzy',name:'战斗狂热',type:'skill',cost:2,desc:'获得 {v} 永久力量，消耗',vals:[2,3,4],exhaust:true},
+  whirlwind: {id:'whirlwind',name:'旋风斩',type:'skill',cost:2,desc:'造成 {v} 伤害 + 抽1牌',vals:[8,11,14]},
+  bloodlust: {id:'bloodlust',name:'嗜血',type:'skill',cost:0,desc:'-3HP，力量+{v}',vals:[2,3,3]},
+  regroup: {id:'regroup',name:'重整旗鼓',type:'skill',cost:1,desc:'回收 {v} 张弃牌',vals:[1,2,2]},
+  iron_armor: {id:'iron_armor',name:'铁甲',type:'equip',cost:2,desc:'每回合 +{v} 护盾',vals:[3,4,5],effect:'start_shield'},
+  whetstone: {id:'whetstone',name:'磨刀石',type:'equip',cost:1,desc:'攻击伤害 +{v}',vals:[2,3,3]},
+  courage_medal: {id:'courage_medal',name:'勇气勋章',type:'equip',cost:2,desc:'每回合力量 +{v}',vals:[1,1,2],effect:'start_strength'},
+  warrior_amulet: {id:'warrior_amulet',name:'战士护符',type:'equip',cost:0,desc:'每回合 +2 护盾',vals:[2,2,2],effect:'start_shield_2'},
+};
+const STARTER_DECK = ['strike','strike','strike','strike','strike','defend','defend','defend','heavy_strike','heavy_strike'];
+const CARD_TYPE_ICON = {attack:'⚔攻击',defense:'🛡防御',skill:'✨技能',equip:'⚙装备'};
+
+// ═══════════════════════════════════════════
+// 怪物
+// ═══════════════════════════════════════════
+const ENEMIES = {
+  ch1: [
+    {id:'forest_wolf',name:'暗影狼',hp:28,intents:[
+      {type:'attack',val:8,text:'造成 8 伤害'},
+      {type:'attack',val:5,text:'造成 5 伤害 + 虚弱',weak:2},
+      {type:'attack',val:8,text:'造成 8 伤害'},
+    ],act(b,i){if(i.weak)b.player.weak=(b.player.weak||0)+i.weak;b._dmgPlayer(i.val)}},
+    {id:'forest_slime',name:'毒液史莱姆',hp:22,intents:[
+      {type:'attack',val:4,text:'造成 4 伤害 + 2 中毒',poison:2},
+      {type:'defend',val:5,text:'获得 5 护盾'},
+      {type:'attack',val:4,text:'造成 4 伤害 + 2 中毒',poison:2},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else{b._dmgPlayer(i.val);if(i.poison)b.player.poison=(b.player.poison||0)+i.poison}}},
+    {id:'forest_treant',name:'古树守卫',hp:35,intents:[
+      {type:'attack',val:6,text:'造成 6 伤害'},{type:'attack',val:6,text:'造成 6 伤害'},
+      {type:'defend',val:8,text:'获得 8 护盾'},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else b._dmgPlayer(i.val)}},
+    {id:'forest_goblin',name:'哥布林掠夺者',hp:25,intents:[
+      {type:'attack',val:5,text:'造成 5 伤害'},{type:'attack',val:5,text:'造成 5×2 伤害',hits:2},
+      {type:'defend',val:4,text:'获得 4 护盾'},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else for(let h=0;h<(i.hits||1);h++)b._dmgPlayer(i.val)}},
+  ],
+  ch1boss: [{
+    id:'boss_treant_king',name:'树精之王',hp:90,isBoss:true,intents:[
+      {type:'attack',val:10,text:'造成 10 伤害'},{type:'defend',val:12,text:'获得 12 护盾'},
+      {type:'attack',val:14,text:'造成 14 伤害'},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else b._dmgPlayer(i.val)},
+    phase(b){b.player.strength+=2;b._log('🌿 树精之王进入二阶段，赐予你力量+2')}
+  }],
+  ch2: [
+    {id:'castle_skeleton',name:'骷髅守卫',hp:32,intents:[
+      {type:'attack',val:8,text:'造成 8 伤害'},{type:'attack',val:8,text:'造成 8 伤害'},
+      {type:'attack',val:12,text:'造成 12 伤害'},
+    ],act(b,i){b._dmgPlayer(i.val)}},
+    {id:'castle_shadow_mage',name:'暗影法师',hp:38,intents:[
+      {type:'attack',val:5,text:'造成 5 伤害 + 虚弱',weak:true},
+      {type:'attack',val:10,text:'造成 10 伤害'},
+      {type:'buff',val:0,text:'获得护盾+力量',buff:true},
+    ],act(b,i){if(i.weak){b._dmgPlayer(5);b.player.weak=(b.player.weak||0)+2}else if(i.buff){b.enemy.shield+=10;b.enemy.strength=(b.enemy.strength||0)+2}else b._dmgPlayer(i.val)}},
+  ],
+  ch2boss: [{
+    id:'boss_death_knight',name:'亡灵骑士',hp:130,isBoss:true,intents:[
+      {type:'attack',val:12,text:'造成 12 伤害'},{type:'attack',val:15,text:'造成 15 伤害'},
+      {type:'defend',val:15,text:'获得 15 护盾'},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else b._dmgPlayer(i.val)},
+    phase(b){b.enemy.strength=(b.enemy.strength||0)+3;b._log('💀 亡灵骑士进入狂暴，力量+3')}
+  }],
+  ch3: [
+    {id:'abyss_worm',name:'深渊蠕虫',hp:50,intents:[
+      {type:'attack',val:12,text:'造成 12 伤害'},{type:'attack',val:8,text:'造成 8 伤害 + 3 中毒',poison:3},
+      {type:'defend',val:0,text:'钻地(近乎无敌)'},
+    ],act(b,i){if(i.type==='defend'){b.enemy.shield+=99;b._log('🐛 钻入地下!')}else{b._dmgPlayer(i.val);if(i.poison)b.player.poison=(b.player.poison||0)+i.poison}}},
+    {id:'abyss_fire_elemental',name:'火焰元素',hp:42,intents:[
+      {type:'attack',val:8,text:'造成 8 伤害 + 2 灼烧',burn:2},{type:'attack',val:14,text:'造成 14 伤害'},
+      {type:'attack',val:6,text:'造成 6 伤害，灼烧翻倍',doubleBurn:true},
+    ],act(b,i){b._dmgPlayer(i.val);if(i.burn)b.player.burn=(b.player.burn||0)+i.burn;if(i.doubleBurn)b.player.burn=(b.player.burn||0)*2}},
+  ],
+  ch3boss: [{
+    id:'boss_abyss_lord',name:'深渊之主',hp:180,isBoss:true,intents:[
+      {type:'attack',val:14,text:'造成 14 伤害'},{type:'attack',val:10,text:'造成 10 伤害 + 3 灼烧',burn:3},
+      {type:'attack',val:18,text:'造成 18 伤害'},{type:'defend',val:20,text:'获得 20 护盾'},
+    ],act(b,i){if(i.type==='defend')b.enemy.shield+=i.val;else{b._dmgPlayer(i.val);if(i.burn)b.player.burn=(b.player.burn||0)+i.burn}},
+    phase(b){b.enemy.strength=(b.enemy.strength||0)+4;b._log('👁 深渊之主睁开第三只眼，力量+4')}
+  }],
+};
+const CHAPTER_NAMES = {1:'迷雾森林',2:'暗影城堡',3:'深渊裂隙'};
+
+// ═══════════════════════════════════════════
+// 遗物
+// ═══════════════════════════════════════════
+const RELICS = {
+  phoenix_feather:{id:'phoenix_feather',name:'凤凰羽毛',rarity:'rare',desc:'死亡时复活，回复50%HP'},
+  energy_crystal:{id:'energy_crystal',name:'能量水晶',rarity:'rare',desc:'每回合AP+1'},
+  vampire_fang:{id:'vampire_fang',name:'吸血鬼之牙',rarity:'rare',desc:'造成伤害的20%转化为HP'},
+  thorn_armor:{id:'thorn_armor',name:'反伤刺甲',rarity:'rare',desc:'受到攻击反弹3伤害'},
+  frost_heart:{id:'frost_heart',name:'冰霜之心',rarity:'rare',desc:'每回合对敌人施加1层虚弱'},
+  berserker_amulet:{id:'berserker_amulet',name:'狂战士护符',rarity:'rare',desc:'HP<50%时力量翻倍'},
+  healing_potion:{id:'healing_potion',name:'生命药水',rarity:'common',desc:'战斗开始回复10%HP(3次)'},
+  strength_ring:{id:'strength_ring',name:'力量戒指',rarity:'common',desc:'首回合力量+2'},
+  shield_rune:{id:'shield_rune',name:'护盾符文',rarity:'common',desc:'战斗开始获得5护盾'},
+  draw_dagger:{id:'draw_dagger',name:'抽牌匕首',rarity:'common',desc:'战斗开始额外抽1牌'},
+  gold_bag:{id:'gold_bag',name:'金币袋',rarity:'common',desc:'战斗胜利额外+3金币'},
+};
+const RELIC_ICON = {phoenix_feather:'🪶',energy_crystal:'💎',vampire_fang:'🦇',thorn_armor:'🛡',frost_heart:'❄',berserker_amulet:'💢',healing_potion:'🧪',strength_ring:'💍',shield_rune:'🔰',draw_dagger:'🗡',gold_bag:'💰'};
+
+// ═══════════════════════════════════════════
+// 全局状态
+// ═══════════════════════════════════════════
+let G = null; // game state
+let B = null; // active battle
+let screen = 'title';
+
+function freshState() {
+  return {
+    hp:70,maxHp:70,gold:0,deck:[...STARTER_DECK,'warrior_amulet','warrior_amulet'],
+    relics:[],chapter:1,floor:0,floorsPerChapter:5,wins:0,talent:null,
+    potionCharges:3,
+  };
+}
+
+// ═══════════════════════════════════════════
+// UI helpers
+// ═══════════════════════════════════════════
+function _(id){return document.getElementById(id)}
+function show(s){screen=s;document.querySelectorAll('.screen').forEach(e=>e.classList.remove('active'));_('screen-'+s).classList.add('active')}
+function toast(msg){const e=_('toast');e.textContent=msg;e.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(()=>e.classList.remove('show'),2200)}
+
+// ═══════════════════════════════════════════
+// 战斗引擎
+// ═══════════════════════════════════════════
+function createBattle(state, enemyDef) {
+  const deck = state.deck.map(id=>({...CARDS[id],star:1}));
+  shuffle(deck);
+  const b = {
+    player:{hp:state.hp,maxHp:state.maxHp,shield:0,ap:0,maxAp:3,strength:0,weak:0,vulnerable:0,poison:0,burn:0},
+    enemy:{name:enemyDef.name,hp:enemyDef.hp,maxHp:enemyDef.hp,shield:0,strength:0,weak:0,vulnerable:0,burn:0},
+    deck,hand:[],drawPile:[...deck],discardPile:[],equipment:[],relics:state.relics,_turn:0,_attacksThisTurn:0,
+    _pendingStrength:0,_thorns:0,_intentIdx:0,_logMessages:[],_enemyDef:enemyDef,_phaseDone:false,
+    _potionCharges:state.potionCharges||3,_talent:state.talent,
+  };
+  drawCards(b,5);
+  startTurn(b);
+  return b;
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}}
+function drawCards(b,n){for(let i=0;i<n;i++){
+  if(b.drawPile.length===0){if(b.discardPile.length===0)break;b.drawPile=[...b.discardPile];b.discardPile=[];shuffle(b.drawPile)}
+  const c=b.drawPile.pop();if(b.hand.length<10)b.hand.push(c);
+}}
+function startTurn(b){
+  b._turn++;b.player.ap=b.player.maxAp+(b.relics.includes('energy_crystal')?1:0);b._attacksThisTurn=0;
+  if(b._pendingStrength>0){b.player.strength+=b._pendingStrength;b._pendingStrength=0}
+  // Equipment effects
+  for(const eq of b.equipment){
+    if(eq.id==='iron_armor')b.player.shield+=eq.vals[eq.star-1];
+    if(eq.id==='courage_medal')b.player.strength+=eq.vals[eq.star-1];
+    if(eq.id==='warrior_amulet')b.player.shield+=2;
+  }
+  if(b._talent==='nature'){b.player.hp=Math.min(b.player.maxHp,b.player.hp+5)}
+  // Relics
+  if(b.relics.includes('strength_ring')&&b._turn===1)b.player.strength+=2;
+  if(b.relics.includes('shield_rune'))b.player.shield+=5;
+  if(b.relics.includes('draw_dagger')&&b._turn===1)drawCards(b,1);
+  if(b.relics.includes('frost_heart'))b.enemy.weak=(b.enemy.weak||0)+1;
+  if(b.relics.includes('healing_potion')&&b._turn===1&&b._potionCharges>0){const h=Math.floor(b.player.maxHp*.1);b.player.hp=Math.min(b.player.maxHp,b.player.hp+h);b._potionCharges--;b._log('🧪 生命药水回复 '+h+' HP')}
+  if(b.relics.includes('berserker_amulet')&&b.player.hp<b.player.maxHp*.5){b.player.strength*=2;b._log('💢 狂战士护符：力量翻倍！')}
+  // Draw to 5
+  const td=5-b.hand.length;if(td>0)drawCards(b,td);
+  // Set intent
+  const ed=b._enemyDef;b._enemyIntent=ed.intents[b._intentIdx%ed.intents.length];b._intentIdx++;
+  // Phase change
+  if(ed.phase&&!b._phaseDone&&b.enemy.hp<=b.enemy.maxHp*.5){b._phaseDone=true;ed.phase(b)}
+  b._log('━━━ 第 '+b._turn+' 回合 ━━━');
+}
+function playCard(b,handIdx){
+  const card=b.hand[handIdx];if(card.cost>b.player.ap)return false;
+  // Whetstone bonus
+  const ws=b.equipment.find(e=>e.id==='whetstone');if(ws&&card.type==='attack')b.player.strength+=ws.vals[ws.star-1];
+  b.player.ap-=card.cost;if(card.type==='attack')b._attacksThisTurn++;
+  const v=card.vals[card.star-1];
+  let played=true;
+  switch(card.id){
+    case'strike':case'heavy_strike':case'cleave':dmgE(b,v+b.player.strength);b._log('⚔ '+card.name+' 造成 '+damage+' 伤害');break;
+    case'slam':dmgE(b,v+b.player.strength);b.enemy.vulnerable=(b.enemy.vulnerable||0)+1;b._log('⚔ 猛击 '+damage+' 伤害 + 1易伤');break;
+    case'execute':{let d=v+b.player.strength;if(b.enemy.hp<b.enemy.maxHp*.5)d*=2;dmgE(b,d);b._log('⚔ 处决 '+d+' 伤害'+(d>v?' (翻倍!)':''));break}
+    case'rage_strike':{let d=v+b.player.strength;if(b._attacksThisTurn>1)d+=3;dmgE(b,d);b._log('⚔ 怒击 '+d+' 伤害');break}
+    case'frenzy':{let t=0;for(let i=0;i<3;i++)t+=dmgE(b,v+b.player.strength);b._log('⚔ 狂乱斩 ×3 = '+t+' 伤害');break}
+    case'mortal_strike':dmgE(b,v+b.player.strength);b._pendingStrength+=2;b._log('⚔ 致命一击 '+damage+' 伤害，下回合力量+2');break;
+    case'defend':b.player.shield+=v;b._log('🛡 格挡 +'+v+' 护盾');break;
+    case'iron_wall':b.player.shield+=v;b._log('🛡 钢铁之壁 +'+v+' 护盾');break;
+    case'counter':b.player.shield+=v;b._thorns+=3;b._log('🛡 反击 +'+v+' 护盾 + 反弹3');break;
+    case'shield_bash':b.player.shield+=v;dmgE(b,Math.floor(b.player.shield*.5));b._log('🛡 盾击 +'+v+' 护盾 + 伤害');break;
+    case'hold_firm':b.player.shield+=v;drawCards(b,1);b._log('🛡 坚守 +'+v+' 护盾 + 抽1');break;
+    case'unyielding':{let s=v;if(b.player.hp<b.player.maxHp*.5)s+=v;b.player.shield+=s;b._log('🛡 不屈 +'+s+' 护盾');break}
+    case'battle_cry':b.player.strength+=v;b._log('💪 战吼 力量+'+v);break;
+    case'charge':drawCards(b,v);b._log('🏃 冲锋 抽'+v+'张');break;
+    case'intimidate':b.enemy.weak=(b.enemy.weak||0)+v;b._log('😨 威压 '+v+'层虚弱');break;
+    case'armor_break':b.enemy.vulnerable=(b.enemy.vulnerable||0)+v;b._log('💔 破甲 '+v+'层易伤');break;
+    case'battle_frenzy':b.player.strength+=v;b._log('💪 战斗狂热 永久力量+'+v);break;
+    case'whirlwind':dmgE(b,v+b.player.strength);drawCards(b,1);b._log('🌪 旋风斩 '+damage+' 伤害 + 抽1');break;
+    case'bloodlust':b.player.hp=Math.max(1,b.player.hp-3);b.player.strength+=v;b._log('🩸 嗜血 -3HP 力量+'+v);break;
+    case'regroup':{let n=Math.min(v,b.discardPile.length);for(let i=0;i<n;i++)b.hand.push(b.discardPile.pop());b._log('🔄 重整旗鼓 回收'+n+'张');break}
+    case'iron_armor':case'whetstone':case'courage_medal':case'warrior_amulet':b.equipment.push(card);b._log('⚙ 装备 '+card.name);break;
+    default:b._log('打出 '+card.name);played=false;
+  }
+  // Remove from hand
+  b.hand.splice(handIdx,1);
+  if(card.exhaust){/* consumed */}else{b.discardPile.push(card)}
+  // Vampire fang
+  if(b.relics.includes('vampire_fang')){const h=Math.floor(damage*.2);b.player.hp=Math.min(b.player.maxHp,b.player.hp+h)}
+  return true;
+}
+var damage=0;
+function dmgE(b,amount){damage=amount;if(b.enemy.vulnerable>0)damage=Math.floor(damage*1.5);if(b.enemy.shield>0){const a=Math.min(b.enemy.shield,damage);b.enemy.shield-=a;damage-=a}b.enemy.hp-=damage;return damage}
+function dmgP(b,amount){let d=amount;if(b.player.weak>0)d=Math.floor(d*.75);if(b.player.vulnerable>0)d=Math.floor(d*1.5);if(b.player.shield>0){const a=Math.min(b.player.shield,d);b.player.shield-=a;d-=a}b.player.hp=Math.max(0,b.player.hp-d);if(b.relics.includes('thorn_armor'))dmgE(b,3);return d}
+battleProto={_dmgPlayer:function(amount){dmgP(this,amount)},_dmgEnemy:function(amount){dmgE(this,amount)},_log:function(m){this._logMessages.push(m);if(this._logMessages.length>100)this._logMessages.shift()}};
+Object.assign(BattleEngine={},battleProto);
+
+function endTurn(b){
+  const i=b._enemyIntent;b._log('👹 '+b.enemy.name+': '+i.text);
+  if(b._enemyDef.act)b._enemyDef.act(b,i);
+  // Thorns
+  if(b._thorns>0){dmgE(b,b._thorns);b._log('🛡 反弹 '+b._thorns+' 伤害');b._thorns=0}
+  // Status ticks
+  if(b.player.poison>0){const d=b.player.poison;b.player.hp-=d;b.player.poison=Math.max(0,b.player.poison-1);b._log('☠ 中毒 '-d+'HP')}
+  if(b.player.burn>0){const d=b.player.burn;b.player.hp-=d;b.player.burn=Math.max(0,b.player.burn-1);b._log('🔥 灼烧 '-d+'HP')}
+  if(b.enemy.burn>0){b.enemy.hp-=b.enemy.burn;b.enemy.burn=Math.max(0,b.enemy.burn-1)}
+  // Decay
+  if(b.player.weak>0)b.player.weak--;if(b.player.vulnerable>0)b.player.vulnerable--;
+  if(b.enemy.weak>0)b.enemy.weak--;if(b.enemy.vulnerable>0)b.enemy.vulnerable--;
+  b._thorns=0;
+  // Check win/lose
+  if(b.enemy.hp<=0){b.enemy.hp=0;return'win'}
+  if(b.player.hp<=0){
+    if(b.relics.includes('phoenix_feather')){b.player.hp=Math.floor(b.player.maxHp*.5);b.relics=b.relics.filter(r=>r!=='phoenix_feather');b._log('🪶 凤凰羽毛：复活！');startTurn(b);return'continue'}
+    b.player.hp=0;return'lose'
+  }
+  startTurn(b);return'continue';
+}
+
+// ═══════════════════════════════════════════
+// Screens
+// ═══════════════════════════════════════════
+
+// ── Title ──
+function startGame(){G=freshState();show('talent');renderTalent()}
+
+// ── Talent ──
+function renderTalent(){
+  _('screen-talent').innerHTML=`
+    <div class="screen active" style="align-items:center;justify-content:center;gap:24px">
+      <div style="font-size:20px;color:var(--green-t)">🌲 森林妖精的祝福</div>
+      <div style="color:var(--dim)">选择一项天赋</div>
+      <div class="talent-list">
+        <div class="talent-card" onclick="pickTalent('nature')">
+          <div class="talent-name">🌿 自然祝福</div><div class="talent-desc">每场战斗开始时回复 5 HP</div></div>
+        <div class="talent-card" onclick="pickTalent('soul')">
+          <div class="talent-name">⚔ 战士之魂</div><div class="talent-desc">初始力量 +2（永久）</div></div>
+        <div class="talent-card" onclick="pickTalent('iron')">
+          <div class="talent-name">🛡 铁壁</div><div class="talent-desc">初始最大 HP +15</div></div>
+      </div>
+    </div>`;
+}
+function pickTalent(t){
+  if(t==='nature')G.talent='nature';
+  if(t==='soul')G.talent='soul';
+  if(t==='iron'){G.talent='iron';G.maxHp=85;G.hp=85}
+  show('map');renderMap()
+}
+
+// ── Map ──
+function renderMap(){
+  const st=G;const isBoss=st.floor>=st.floorsPerChapter-1;
+  const nodes=[];
+  if(isBoss){
+    nodes.push({type:'boss',icon:'💀',label:'Boss',color:'#f44336',enemyKey:'ch'+st.chapter+'boss'});
+  }else{
+    const types=[{type:'battle',icon:'⚔',label:'战斗',color:'#e53935',w:4},{type:'shop',icon:'🛒',label:'商店',color:'#4caf50',w:2},{type:'rest',icon:'☕',label:'休息',color:'#29b6f6',w:1},{type:'event',icon:'❓',label:'事件',color:'#ab47bc',w:2}];
+    const tw=types.reduce((s,t)=>s+t.w,0);const n=2+Math.floor(Math.random()*2);
+    for(let i=0;i<n;i++){let r=Math.random()*tw;for(const t of types){r-=t.w;if(r<=0){nodes.push(t);break}}}
+  }
+  _('screen-map').innerHTML=`
+    <div class="screen active" style="flex-direction:column">
+      <div class="topbar">
+        <span class="stat">❤ ${st.hp}/${st.maxHp}</span><span class="stat">💰 ${st.gold}</span>
+        <span class="stat">📖 第${st.chapter}章</span><span class="stat">👣 ${st.floor+1}/${st.floorsPerChapter}</span>
+        <div style="display:flex;gap:6px;margin-left:auto">${st.relics.map(r=>'<span class="relic-chip">'+(RELIC_ICON[r]||'💍')+' '+r+'</span>').join('')}</div>
+      </div>
+      <div class="map-area">
+        <div class="map-title">🏰 第${st.chapter}章 — ${CHAPTER_NAMES[st.chapter]}</div>
+        <div class="node-list">${nodes.map((n,i)=>`
+          <div class="node" style="border-color:${n.color}" onclick="clickNode(${i})">
+            <div class="node-icon">${n.icon}</div><div class="node-label">${n.label}</div></div>`).join('')}</div>
+        <div style="color:var(--dim);font-size:10px">牌组: ${st.deck.length} 张</div>
+      </div>
+    </div>`;
+  window._nodes=nodes;
+}
+function clickNode(i){const n=window._nodes[i];if(n.type==='battle'||n.type==='boss')startBattle(n);else if(n.type==='shop')renderShop();else if(n.type==='rest'){G.hp=Math.min(G.maxHp,G.hp+Math.floor(G.maxHp*.3));G.floor++;toast('☕ 休息恢复 HP');renderMap()}else if(n.type==='event')handleEvent()}
+
+// ── Battle ──
+function startBattle(node){
+  let pool;if(node.type==='boss')pool=ENEMIES['ch'+G.chapter+'boss'];else pool=ENEMIES['ch'+G.chapter];
+  const ed=pool[Math.floor(Math.random()*pool.length)];
+  B=createBattle(G,ed);
+  show('battle');renderBattle();
+}
+function renderBattle(){
+  const b=B;if(!b)return;const ps=b.player,es=b.enemy;
+  _('screen-battle').innerHTML=`
+    <div class="screen active">
+      <div class="enemy-area">
+        <div class="enemy-info"><span class="enemy-name">👹 ${es.name}</span>
+          <div class="hp-bar"><div class="hp-fill enemy" style="width:${es.hp/es.maxHp*100}%"></div></div>
+          <span style="font-size:12px;min-width:60px">${Math.max(0,es.hp)}/${es.maxHp}</span></div>
+        <div class="status-list">${es.shield>0?'<span class="status shield">🛡'+es.shield+'</span>':''}${es.weak>0?'<span class="status weak">😨'+es.weak+'</span>':''}${es.vulnerable>0?'<span class="status vul">💔'+es.vulnerable+'</span>':''}${es.strength>0?'<span class="status str">💪'+es.strength+'</span>':''}</div>
+        ${b._enemyIntent?'<div class="intent-box">🎯 下回合: '+b._enemyIntent.text+'</div>':''}
+      </div>
+      <div class="player-area">
+        <div class="player-info"><span style="color:var(--green-t);font-weight:bold">YOU</span>
+          <div class="hp-bar"><div class="hp-fill player" style="width:${ps.hp/ps.maxHp*100}%"></div></div>
+          <span style="font-size:12px">${ps.hp}/${ps.maxHp}</span>
+          <span style="color:var(--blue)">⚡ ${ps.ap}/${ps.maxAp} AP</span></div>
+        <div class="status-list">${ps.shield>0?'<span class="status shield">🛡'+ps.shield+'</span>':''}${ps.strength>0?'<span class="status str">💪'+ps.strength+'</span>':''}${ps.weak>0?'<span class="status weak">😨'+ps.weak+'</span>':''}${ps.vulnerable>0?'<span class="status vul">💔'+ps.vulnerable+'</span>':''}${ps.poison>0?'<span class="status poison">☠'+ps.poison+'</span>':''}${ps.burn>0?'<span class="status burn">🔥'+ps.burn+'</span>':''}</div>
+      </div>
+      <div class="hand-area">${b.hand.map((c,i)=>`
+        <div class="card ${c.type} ${b.player.ap>=c.cost?'':'disabled'}" onclick="clickCard(${i})">
+          <div class="card-cost">${c.cost}⚡</div><div class="card-name">${c.name}</div>
+          <div class="card-type">${CARD_TYPE_ICON[c.type]||''}</div>
+          <div class="card-star">★</div>
+          <div class="card-desc">${(c.desc||'').replace('{v}',c.vals[c.star-1])}</div></div>`).join('')}</div>
+      <div class="actions">
+        <button class="btn" onclick="doEndTurn()">⏩ 结束回合</button>
+        <div class="equip-bar">${b.equipment.map(e=>'<span class="equip-chip">⚙ '+e.name+'</span>').join('')}</div>
+      </div>
+      <div class="log">${b._logMessages.slice(-6).map(m=>'<div>'+m+'</div>').join('')}</div>
+    </div>`;
+}
+function clickCard(i){if(!B||B.player.ap<B.hand[i].cost)return;playCard(B,i);renderBattle()}
+function doEndTurn(){const r=endTurn(B);renderBattle();
+  if(r==='win'){
+    const gold=5+Math.floor(Math.random()*6)+(G.relics.includes('gold_bag')?3:0);
+    G.gold+=gold;G.wins++;G.floor++;
+    if(G.floor>=G.floorsPerChapter){if(G.chapter>=3){show('victory');renderVictory();return}G.chapter++;G.floor=0}
+    if(Math.random()<.6){const pool=Object.keys(CARDS).filter(k=>!STARTER_DECK.includes(k));const choices=[];for(let i=0;i<3;i++){const idx=Math.floor(Math.random()*pool.length);choices.push(pool[idx]);pool.splice(idx,1);if(pool.length<3)break}renderReward(choices,'✅ 胜利！+'+gold+' 金币')}
+    else{toast('✅ 胜利！+'+gold+' 金币');show('map');renderMap()}
+  }else if(r==='lose'){G.losses=(G.losses||0)+1;show('gameover');renderGameOver()}
+}
+
+// ── Reward ──
+function renderReward(choices,msg){
+  show('reward');
+  _('screen-reward').innerHTML=`
+    <div class="screen active" style="align-items:center;padding-top:40px">
+      <div class="reward-title">🎁 选择一张卡牌</div>
+      ${msg?'<div style="color:var(--green-t);text-align:center;margin-bottom:12px;font-size:13px">'+msg+'</div>':''}
+      <div class="reward-cards">${choices.map((cid,i)=>{const d=CARDS[cid];return`
+        <div class="reward-card" onclick="pickReward('${cid}')">
+          <div style="font-size:13px;color:var(--blue)">${d.cost}⚡</div>
+          <div style="font-size:14px;color:var(--text);font-weight:bold">${d.name}</div>
+          <div style="font-size:10px;color:var(--dim)">${CARD_TYPE_ICON[d.type]||''}</div>
+          <div style="font-size:10px;color:var(--dim)">${(d.desc||'').replace('{v}',d.vals[0])}</div></div>`}).join('')}</div>
+      <button class="btn" onclick="skipReward()" style="margin-top:16px;opacity:.5">跳过</button></div>`;
+  window._choices=choices;
+}
+function pickReward(cid){G.deck.push(cid);toast('获得: '+CARDS[cid].name);show('map');renderMap()}
+function skipReward(){show('map');renderMap()}
+
+// ── Shop ──
+function renderShop(){
+  show('shop');const st=G;
+  const pool=Object.keys(CARDS).filter(k=>!STARTER_DECK.includes(k));
+  const stock=[];for(let i=0;i<4;i++){const idx=Math.floor(Math.random()*pool.length);stock.push({id:pool[idx],price:8+Math.floor(Math.random()*7)});pool.splice(idx,1);if(pool.length<4)break}
+  window._stock=stock;
+  _('screen-shop').innerHTML=`
+    <div class="screen active">
+      <div class="topbar"><span class="stat">💰 ${st.gold} 金币</span></div>
+      <div class="shop-title">🛒 商店</div>
+      <div class="shop-list">${stock.map((s,i)=>{const d=CARDS[s.id];const can=st.gold>=s.price;return`
+        <div class="shop-item ${can?'':'disabled'}" onclick="buyCard(${i})">
+          <span><b>${d.name}</b> <span style="font-size:10px;color:var(--dim)">${CARD_TYPE_ICON[d.type]||''} ${(d.desc||'').replace('{v}',d.vals[0]).substring(0,25)}</span></span>
+          <span class="shop-price">${s.price} 💰</span></div>`}).join('')}</div>
+      <button class="btn" onclick="leaveShop()" style="margin-top:12px">离开商店</button></div>`;
+}
+function buyCard(i){const s=window._stock[i];if(G.gold>=s.price){G.gold-=s.price;G.deck.push(s.id);toast('购买: '+CARDS[s.id].name);renderShop()}}
+function leaveShop(){G.floor++;show('map');renderMap()}
+
+// ── Event ──
+function handleEvent(){
+  const events=[
+    {text:'🧙 神秘老人赠送一个遗物',act(){const p=Object.keys(RELICS).filter(k=>!G.relics.includes(k));if(p.length)G.relics.push(p[Math.floor(Math.random()*p.length)])}},
+    {text:'💰 发现了一袋金币！+12',act(){G.gold+=12}},
+    {text:'💎 发光的宝箱 +8金币 +遗物',act(){G.gold+=8;if(Math.random()<.3){const p=Object.keys(RELICS).filter(k=>!G.relics.includes(k));if(p.length)G.relics.push(p[Math.floor(Math.random()*p.length)])}}},
+    {text:'🕳 掉进陷阱，-10HP',act(){G.hp=Math.max(1,G.hp-10)}},
+  ];
+  const e=events[Math.floor(Math.random()*events.length)];e.act();G.floor++;toast(e.text);renderMap()
+}
+
+// ── Victory / Game Over ──
+function renderVictory(){
+  _('screen-victory').innerHTML=`
+    <div class="screen active" style="align-items:center;justify-content:center;gap:16px">
+      <div style="font-size:64px">🏆</div><div style="font-size:24px;color:var(--green-t)">通关！</div>
+      <div style="color:var(--dim)">胜场: ${G.wins} · 金币: ${G.gold}</div>
+      <button class="btn primary" onclick="G=freshState();show('title');_('screen-title').classList.add('active')">再来一局</button></div>`;
+}
+function renderGameOver(){
+  _('screen-gameover').innerHTML=`
+    <div class="screen active" style="align-items:center;justify-content:center;gap:16px">
+      <div style="font-size:64px">💀</div><div style="font-size:24px;color:var(--red)">阵亡</div>
+      <button class="btn primary" onclick="G=freshState();show('title');_('screen-title').classList.add('active')">再来一局</button></div>`;
+}
+
+function showHelp(){
+  alert('⚔ 勇者牌局 — 玩法说明\n\n🃏 回合制卡牌Roguelike\n每回合3AP，打出手牌消耗AP\n回合结束 → 敌人行动 → 状态结算\n\n🗺 每章5层，最后一层是Boss\n🛒 商店买牌 | ☕ 休息回血 | ❓ 随机事件\n\n⚔攻击 🛡防御 ✨技能 ⚙装备\n虚弱=攻击-25% | 易伤=受伤+50%\n护盾=吸收伤害 | 力量=攻击+\n中毒/灼烧=每回合扣血\n\n🏆 通关3章即胜利！');
+}
+</script>
+</body>
+</html>

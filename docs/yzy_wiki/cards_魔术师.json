@@ -1,0 +1,362 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "天降炸弹",
+    "description": "抽2张牌使用其他牌时这张牌消耗-1",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "魔术力场",
+    "description": "本回合，当反制牌置入战场时，抽1张牌(最多3张)",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "误导",
+    "description": "敌方使用攻击牌时:随机获得敌方1张手牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "连锁机关",
+    "description": "敌方回合反制牌触发时:造成2次2点伤害敌方回合结束前受到伤害+3",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "备用牌盒",
+    "description": "触发3次反制牌后破坏这张牌被破坏时获得2张鬼牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "银色披风",
+    "description": "回合开始时从牌组使用张反制牌或攻击牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "念力爆破",
+    "description": "造成30点穿刺伤害",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "木偶戏法",
+    "description": "获得你接下来使用的1张反制牌的2张复制*",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "布满陷阱",
+    "description": "获得你接下来使用的1张反制牌的复制*",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "必杀扑克",
+    "description": "造成6点伤害本回合你每使用过1次咒术牌，伤害+1",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "吹气",
+    "description": "获得5点法力手牌中最高的法力消耗变为0",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "魔术帘幕",
+    "description": "这回合法力消耗减少1点，抽1张牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "魔术棒",
+    "description": "回合结束时手中的咒术牌法力消耗-4",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "变换",
+    "description": "从牌组抽I张咒术牌交换手牌中最高和最低的法力消耗",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "清晰术",
+    "description": "这回合法力消耗减少3点",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "复制道具",
+    "description": "选择并破坏一张装备牌将其2张复制洗入牌组",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "魔术手套",
+    "description": "使用2张行动牌后破坏这张牌被破坏时,将3张恶作剧洗入敌方牌组",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "超能装置",
+    "description": "每使用2张攻击牌获得一张念力爆破*",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "诡计",
+    "description": "移除从牌组使用3张反制牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "舞台剧",
+    "description": "移除，获得1张随机反制牌*",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "包扎伤口",
+    "description": "丢弃所有手牌抽2张牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "遗失",
+    "description": "抽3张牌然后丢弃2张手牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "幻术",
+    "description": "破坏你的装备牌每破坏1张本次战斗伤害+2",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "巧夺",
+    "description": "敌方回合反制牌触发时:随机获得敌方1张手牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "魔术丝帽",
+    "description": "当你使用反制牌的时候敌方获得2点流血",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "杂技",
+    "description": "移除，从牌组使用并移除3张攻击牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "扑克飞镖",
+    "description": "造成2点伤害这张牌回到手牌且法力消耗+1",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "充能棒",
+    "description": "使用2张咒术牌后破坏装备区域的此牌被破坏时，抽2张牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "千变万化",
+    "description": "抽2张牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "暗箱操作",
+    "description": "复原所有高于原始伤害的法力消耗",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "恶作剧惊魂",
+    "description": "造成敌方恶作剧数量3倍的穿刺伤害，将1张恶作剧洗入敌方牌组",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "回收",
+    "description": "丢弃所有手牌并重新抽相同数量的牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "帽子戏法",
+    "description": "移除任意方使用攻击牌时获得其2张复制*",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "鬼牌",
+    "description": "这张牌视为你使用的上一张咒术牌",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "悬浮",
+    "description": "下1张咒术牌额外生效2次(对悬浮无效)",
+    "classes": [
+      "魔术师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "千把刀",
+    "description": "每携带1张攻击牌，便造成1次4点伤害",
+    "classes": [
+      "魔术师"
+    ]
+  }
+]

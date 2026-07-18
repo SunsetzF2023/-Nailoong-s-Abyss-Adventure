@@ -1,0 +1,106 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "背刺",
+    "description": "造成2点伤害本回合每使用1张行动牌此牌伤害+1",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "信仰自然",
+    "description": "抽1张牌使其伤害翻倍",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "法力",
+    "description": "获得6点法力",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "嘲讽",
+    "description": "双方各抽3张牌敌方丢弃所有非玫击牌",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "反制牌",
+    "name": "下马威",
+    "description": "敌方使用攻击牌时:造成6点伤害，抽1张牌",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "飞奔",
+    "description": "行动力+2，抽2张牌",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "生灵",
+    "description": "合成素材造成5点穿刺伤害成长:触发自身效果",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "狂战斧",
+    "description": "每当你使用1张普通攻击将1张复制*加入手牌",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "元素波动",
+    "description": "造成2点火与2点水与2点雷属性伤害",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "处决",
+    "description": "造成2点伤害敌方生命低于30%时造成10倍伤害",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "月光法典",
+    "description": "你的回合开始时获得3点法力",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "原始配方",
+    "description": "回合开始时，移除这张牌，抽1张牌获得3点法力",
+    "classes": []
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "捕兽夹",
+    "description": "敌方每次使用攻击牌对其造成1点伤害其每有一张手牌伤害+",
+    "classes": []
+  }
+]

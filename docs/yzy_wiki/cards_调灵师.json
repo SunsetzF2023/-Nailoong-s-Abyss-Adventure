@@ -1,0 +1,582 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "雾灵",
+    "description": "合成素材造成6点水属性伤害合成时，复制雾灵以外的素材到手牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "自然冥想",
+    "description": "移除，获得8点法力本次战斗行动力+1",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "放归",
+    "description": "移除手牌所有灵兽回收合成素材并使其伤害翻倍",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "冷风",
+    "description": "随机获得1张素材敌方获得10点寒冷",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "风灵",
+    "description": "合成素材造成4点雷属性伤害抽张牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "心如止水",
+    "description": "获得6点护甲获得6点法力当你合成时将这张牌置入手牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "复苏",
+    "description": "获得10点法力成长:这张牌额外获得5点法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "成长之心",
+    "description": "抽2张牌，并触发其成长效果，优先抽取成长牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "花灵",
+    "description": "合成素材造成5点伤害合成时，合成产物法力消耗翻倍，伤害翻倍",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "先灵",
+    "description": "合成素材造成5点伤害无效敌方下1张牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "毒灵",
+    "description": "合成素材造成5点穿刺伤害施加等量中毒",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "光灵",
+    "description": "合成素材造成4点穿刺伤害获得伤害值一半的法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "预言未来",
+    "description": "下一次查看卡牌时可以选择任意数量的卡牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "星灵",
+    "description": "合成素材造成5点伤害伤害重复1次",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "鹰翎神帽",
+    "description": "回合开始时获得6点法力抽1张牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "地灵",
+    "description": "合成素材造成6点伤害恢复伤害值一半的生命",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "日灵",
+    "description": "合成素材造成5点火属性伤害被移除时获得1张复制",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "洞悉万物",
+    "description": "移除，查看牌组5张牌选择2张牌抽取",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "自然循环",
+    "description": "选择并移除张手牌抽2张牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵能流转",
+    "description": "查看2张随机素材牌选择1张获得",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "亲近自然",
+    "description": "获得6点法力触发手牌成长效果",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "请灵",
+    "description": "查看牌组3张牌选择1张加入手牌若选择了素材则获得1张复制",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "星罗棋布",
+    "description": "获得12点法力从牌组使用素材直到你耗尽法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "掌控自然",
+    "description": "移除，将本回合使用的上一张牌移回手牌使其消耗减半",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "唤灵",
+    "description": "获得5点法力从牌组抽1张法力消耗最高的牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "仰观宇宙",
+    "description": "本次战斗抽牌数+1合成卡牌所需素材数+1",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "草灵",
+    "description": "合成素材造成1点伤害成长:伤害+3",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "降灵",
+    "description": "造成5点穿刺伤害手牌法力消耗-1当你合成时将这张牌置入手牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "海灵",
+    "description": "合成素材造成5点水属性伤害返回牌组顶部",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "冰灵",
+    "description": "合成素材造成6点水属性伤害施加等量寒冷",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "起风",
+    "description": "抽2张牌，行动力+2成长:行动力消耗-1",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "万物生长",
+    "description": "获得8点法力成长:获得4点护甲",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "灵能结晶",
+    "description": "移除获得等同于手牌法力消耗之和的法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "橡树之心",
+    "description": "每触发1个成长效果获得2点护甲",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "拜火",
+    "description": "触发手牌成长效果2次",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "自然仪杖",
+    "description": "合成时，移除这张牌获得10点法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "占星",
+    "description": "本次战斗查看卡牌时可以额外选择1张",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "回旋",
+    "description": "获得6点法力将你本回合使用的上1张牌移回牌组顶",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "神威",
+    "description": "抽1张牌触发手牌成长效果",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "法力牌",
+    "name": "骨卜",
+    "description": "移除，抽1张牌手牌法力消耗-1",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "月灵",
+    "description": "合成素材，移除造成3点穿刺伤害伤害重复1次",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "万物归一",
+    "description": "移除，将手中所有素材以及灵兽直接合成",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "石灵",
+    "description": "合成素材造成6点伤害",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "三生万物",
+    "description": "选择手牌1张素材获得2张复制并将这3张牌直接合成",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "影灵",
+    "description": "合成素材造成5点穿刺伤害合成时，复制合成产物",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "雪灵",
+    "description": "合成素材造成8点水属性伤害成长:法力消耗减半",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "神谕术",
+    "description": "移除，抽张牌本次战斗.查看卡牌时额外查看1张牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵兽呼唤",
+    "description": "移除，将本次战斗合成过的所有灵兽移回手牌",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "树灵",
+    "description": "合成素材造成1点伤害成长:伤害+8",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "快速调灵",
+    "description": "查看4张随机素材选择其中2张直接合成",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "往事书",
+    "description": "当你查看你的卡牌时使被查看的牌伤害+4",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "火灵",
+    "description": "合成素材造成6点火属性伤害合成时，获得1张火灵",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "观者面具",
+    "description": "回合结束时造成1点穿刺伤害本次战斗每查看过1张牌，伤害+1",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵媒术",
+    "description": "移除查看牌组5张素材牌选择1张获得",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "滋养",
+    "description": "触发手牌和牌组所有成长效果",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "捕梦网",
+    "description": "查看3张随机素材牌选择1张获得成长:额外查看1张",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "水灵",
+    "description": "合成素材造成7点水属性伤害合成时，获得7点法力",
+    "classes": [
+      "调灵师"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "咒术牌",
+    "name": "亡灵",
+    "description": "合成素材造成13点火属性伤害合成时，移除合成产物",
+    "classes": [
+      "调灵师"
+    ]
+  }
+]

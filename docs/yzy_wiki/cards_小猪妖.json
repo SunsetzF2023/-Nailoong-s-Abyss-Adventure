@@ -1,0 +1,682 @@
+[
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "飞去来",
+    "description": "造成5点伤害若这张牌被丢弃回到手牌并伤害+5",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "射雁舞",
+    "description": "每装备了1件装备造成1次4点伤害",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "冷箭",
+    "description": "造成6点伤害无效敌方下一张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "贴身护甲",
+    "description": "获得4点护甲将这张牌移回手牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "火焰箭",
+    "description": "造成6点伤害所有手牌伤害+2",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "土遁术",
+    "description": "获得6点护甲行动力+3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "猪突豨勇",
+    "description": "消耗剩余行动力每消耗1点造成3点伤害并获得等量护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "千斤踏",
+    "description": "造成3点伤害当你造成伤害时手牌中这张牌伤害+]",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "投石器",
+    "description": "每使用1张行动牌随机1张手牌伤害+1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "横冲直撞",
+    "description": "本回合你的攻击牌额外触发I次效果",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "獠牙冲",
+    "description": "造成4点伤害当你使用行动牌时手牌中这张牌伤害+2",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "卜筮术",
+    "description": "随机一张手牌伤害+7",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "走为上策",
+    "description": "直到下回合受到伤害-3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "疾风箭",
+    "description": "造成6点伤害行动力+1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "连环弩",
+    "description": "每丢弃3张牌抽1张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "顽抗",
+    "description": "抽2张牌使其伤害+4",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "装神弄鬼",
+    "description": "敌方下回合开始时丢弃2张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵敏嗅觉",
+    "description": "将你伤害最高的卡牌加入手牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "飞鱼袋",
+    "description": "当你使用一张箭牌获得2点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "悍勇",
+    "description": "每有1张手牌行动力+1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "仿造术",
+    "description": "选择并复制你装备着的一张装备牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "无底袋",
+    "description": "回合结束时丢弃所有手牌下回合抽等量手牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "袖箭",
+    "description": "回合结束时造成7点伤害这张牌被丢弃时装备1张复制",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "滑行",
+    "description": "抽1张牌行动力+3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "飞身踢",
+    "description": "使1张随机手牌伤害翻倍",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "瑟缩",
+    "description": "获得3点护甲每装备1件装备重复1次",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "泥浆浴",
+    "description": "获得2点护甲4次",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "家传秘术",
+    "description": "造成17点伤害若这张牌被丢弃回到手牌并消耗-1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "顽抗",
+    "description": "抽2张牌使其伤害+4",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "美味肉包",
+    "description": "每使用2张攻击牌行动力+1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "竹刺篾片",
+    "description": "每丢弃1张牌造成2点伤害",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "猪猪滚球",
+    "description": "造成4点伤害此牌伤害+1移回手牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "急中生智",
+    "description": "获得1张随机行动牌急中生智被丢弃时获得2张随机行动牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "家传锦囊",
+    "description": "每使用4张行动牌抽张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "妙蹄空空",
+    "description": "获得2张随机攻击牌*",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "泥浆尖壳",
+    "description": "每使用1张行动牌获得1点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "蓄势",
+    "description": "你的手牌伤害+3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "粗制箭",
+    "description": "造成4点伤害在你获得护甲时手牌中此牌伤害+1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "逃生",
+    "description": "丢弃所有手牌抽5张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "分身术",
+    "description": "选择最多3张手牌丢弃获得各1张复制",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "飞沙",
+    "description": "造成9点伤害这张牌被丢弃时获得9点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "磨刀石",
+    "description": "当你的卡牌伤害增加时额外增加1点",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "钢鬃",
+    "description": "获得5点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "精准的箭",
+    "description": "造成5点伤害抽2张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "窥查",
+    "description": "抽2张牌下回合行动力+2",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "羽毛箭",
+    "description": "造成6点伤害抽张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "缓兵之计",
+    "description": "丢弃牌组所有攻击牌抽1张牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "贪食",
+    "description": "抽取消耗最高的行动牌获得等同于其消耗的行动力",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "厚皮",
+    "description": "获得4点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "木甲",
+    "description": "敌方使用玫击牌后你获得1点护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "名字很长的独门绝技",
+    "description": "造成1点伤害当与这张牌不同的手牌伤害增加时手牌这张牌伤害也增加",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "荆棘草甲",
+    "description": "获得护甲时造成2点伤害",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "妖怪长枪",
+    "description": "回合结束时随机张手牌伤害+2",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "妈妈的水葫芦",
+    "description": "抽2张牌(战斗开始时获得该牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "仿造术",
+    "description": "选择并复制你装备着的一张装备牌",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "妙计",
+    "description": "选择1张手牌使其伤害翻倍并将其丢弃",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "蓄势",
+    "description": "你的手牌伤害+3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "名字很长的独门绝技",
+    "description": "造成1点伤害当与这张牌不同的手牌伤害增加时手牌这张牌伤害也增加",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "投掷箭",
+    "description": "造成7点伤害被其他效果丢弃时造成7点伤害2次",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "瞌睡咒",
+    "description": "敌方所有卡牌伤害-1",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "闪电弩",
+    "description": "每抽张牌造成1点伤害",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "舍身冲撞",
+    "description": "失去所有护甲造成3倍的伤害",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "走为上策",
+    "description": "直到下回合受到伤害-3",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "装备牌",
+    "name": "祖先护符",
+    "description": "回合开始时你的手牌伤害+2",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "钻心箭",
+    "description": "造成1点伤害4次",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "攻击牌",
+    "name": "凌空闪",
+    "description": "造成3点伤害2次获得等量护甲",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "灵魂出窍",
+    "description": "移除获得1个额外回合",
+    "classes": [
+      "小猪妖"
+    ]
+  },
+  {
+    "version": "经典模式",
+    "game": "月圆之夜",
+    "card_type": "行动牌",
+    "name": "皮糙肉厚",
+    "description": "抽3张牌行动力+3获得护甲时手牌这张牌消耗-1",
+    "classes": [
+      "小猪妖"
+    ]
+  }
+]

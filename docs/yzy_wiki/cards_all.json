@@ -1,0 +1,6870 @@
+{
+  "契约师": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "寒冷之审判",
+      "description": "移除，获得5点审判每有1点审判敌方获得1点寒冷",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "瘟疫之审判",
+      "description": "获得5点审判本次战斗，回合开始时获得2点审判",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "招魂水晶",
+      "description": "移除，汲取3点法力将3张招魂术洗入牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "魂飞魄散",
+      "description": "造成敌方牌组数量的穿刺伤害",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "恐惧低语",
+      "description": "获得5点法力将2张恐惧洗入敌方牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "生死逆转",
+      "description": "移除，对调你的当前生命和已损失生命",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "冥界引路人",
+      "description": "从3张随机牌中选择1张获得其效果翻倍",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "痛苦分担",
+      "description": "移除装备1个灵魂锁链",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "签订契约",
+      "description": "移除，抽1张牌可再使用1次",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "死亡怀表",
+      "description": "移除，抽2张牌10%几率获得10点审判",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂献祭",
+      "description": "移除，获得2张消耗生命的牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "无尽炼狱",
+      "description": "抽2张牌下回合少抽I张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "灵魂收割",
+      "description": "造成5点穿刺伤害若敌方没有法力则敌方失去一半生命最多失去60点)",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "虚无之审判",
+      "description": "获得5点审判无效敌方下1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "巨物恐惧症",
+      "description": "移除，抽2张牌将2张恐惧洗入敌方牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "能量吸收",
+      "description": "移除，本次战斗当你在自己回合失去生命时恢复1点生命",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "引魂术",
+      "description": "汲取5点法力",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "还魂术",
+      "description": "移除，随机获得2张被移除的牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "命运操控",
+      "description": "移除，接下来2回合你运气变好",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "冥火",
+      "description": "造成5点穿刺伤害随机1至5次",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "复仇怨魂",
+      "description": "造成等同于你本次战斗失去过的生命总量的伤害",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "恐惧障壁",
+      "description": "将2张恐惧洗入敌方牌组，直到下回合你受到伤害-2",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "死神视角",
+      "description": "移除，获得5点法力从牌组抽张消耗最低的咒术牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "选取灵魂",
+      "description": "移除，从3张咒术牌中选择1张，将2张复制洗入双方牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "能量流动",
+      "description": "获得5点法力汲取5点法力",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "死亡收割",
+      "description": "造成4点穿刺伤害1至3次",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "幽闭恐惧症",
+      "description": "将1至4张恐惧洗入敌方牌组无效敌方下1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂提取",
+      "description": "移除，查看敌方的牌你可以选择1张牌来永久替换掉这张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "招魂术",
+      "description": "汲取3点法力抽1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "猩红绽放",
+      "description": "移除，装备1张冥界花将此牌的复制洗入牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "灵魂榨取",
+      "description": "汲取7点法力30%几率从敌方牌组获得1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂宝盒",
+      "description": "移除，抽取消耗为2,4,6的牌各一张",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "孤注一掷",
+      "description": "获得1至3张随机牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "炼狱之审判",
+      "description": "获得5点审判抽1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "摆渡",
+      "description": "造成5点穿刺伤害若敌方没有法力则你抽2张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "斜掠",
+      "description": "移除，将所有手牌洗入牌组底部抽洗入数量+1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "灵魂凝固",
+      "description": "移除，造成5点穿刺伤害无效敌方的下1张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "死神之手",
+      "description": "依次50%几率触发:行动力+2，抽2张牌汲取6点法力",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "灵魂冻结",
+      "description": "移除无效敌方的下2张牌",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "消逝",
+      "description": "吸取敌方6点生命汲取6点法力",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "大难临头",
+      "description": "获得2张随机审判牌*",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "溃散",
+      "description": "造成8点穿刺伤害将2张恐惧洗入敌方牌组",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "危险契约",
+      "description": "将你的生命值变为1本回合你造成的伤害翻倍，并吸取10%生命",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "通灵术",
+      "description": "移除，若敌方没有法力则手牌所有咒术牌消耗+2且效果翻倍",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "暗中窥视",
+      "description": "抽2张牌你失去生命时，手中的此牌消耗减少",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "能量同化",
+      "description": "移除，本次战斗当你在自己回合失去生命时恢复2点生命",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "阴云密布",
+      "description": "获得5点法力获得5点审判",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "恐惧来袭",
+      "description": "将2张恐惧洗入敌方牌组，本次战斗敌方的咒术牌消耗+1",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "死神硬币",
+      "description": "移除，获得1金币直到你下个回合开始你运气变好",
+      "classes": [
+        "契约师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "血色之审判",
+      "description": "移除，获得5点审判每有4点审判吸取敌方1点生命",
+      "classes": [
+        "契约师"
+      ]
+    }
+  ],
+  "狼人": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "刺伤",
+      "description": "移除造成12点穿刺伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "迷失方向",
+      "description": "当敌方使用行动牌时:将其无效并获得其效果",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "炸弹",
+      "description": "造成30点火属性伤害将这张牌永久移出游戏",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "专注",
+      "description": "抽2张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "恢复理智",
+      "description": "移除，抽张牌失去所有狂怒获得等量行动力",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "突进",
+      "description": "移除，抉择:抽2张牌或行动力+3",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "横扫",
+      "description": "所有手牌变为和最左边的手牌一样",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "苦战",
+      "description": "手牌中的所有攻击牌的复制*洗入牌组抽张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "绕后",
+      "description": "移除，丢弃所有手牌并抽相同数量+2张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "疾步夜行",
+      "description": "移除从牌组使用2张攻击牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "披荆斩棘",
+      "description": "造成4点伤害从牌组使用1张攻击牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "狼之怒火",
+      "description": "移除，你携带的牌等级之和每有2点造成1点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "狼人血脉",
+      "description": "造成2点伤害获得2点狂怒",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "锐利目光",
+      "description": "敌方失去最多3点行动力，我方获得等量行动力",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成6点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "恐惧之咬",
+      "description": "移除，造成4点伤害敌方获得弱化1回合",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "敏锐嗅觉",
+      "description": "移除从牌组选择1张牌加入手牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "圆月的召唤",
+      "description": "移除获得3点狂怒",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "威慑",
+      "description": "移除，无效敌方接下来使用的2张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "终极形态",
+      "description": "造成1次3点伤害吸取等量生命这张牌不会变化)",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "强袭",
+      "description": "移除，本次战斗当你使用行动牌时从牌组使用1张攻击牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "虚晃",
+      "description": "移除，选择手牌的1张攻击牌，将其4张复制*洗入牌组",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "品鉴",
+      "description": "移除，查看3张随机牌你可以选择一张永久获得(剩余3次机会)",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "特殊牌",
+      "name": "商品订单",
+      "description": "购买此牌时，刷新商品",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "速度之靴",
+      "description": "你的回合开始时抽张牌，行动力+1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "恶魔手镜",
+      "description": "回合开始时将1张恶作剧洗入敌方牌组",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "退缩",
+      "description": "敌方使用伤害牌时:将其无效，抽张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "月之轮回",
+      "description": "抉择:获得2点狂怒上限或获得4点狂怒",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "狼图腾",
+      "description": "回合开始时移除获得2点狂怒上限抽张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "潜伏",
+      "description": "移除，狂怒上限翻倍",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "无中生有",
+      "description": "移除获得2张随机牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "独行",
+      "description": "移除，抽1张牌获得1点狂怒上限",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "饥饿",
+      "description": "移除，复制所有被移除的攻击牌并洗入牌组",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "迷失森林",
+      "description": "获得2张随机攻击牌*",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "狼之咆哮",
+      "description": "移除，抉择:敌方无法使用攻击牌/行动牌/咒术牌，持续2回合",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "卡片速递",
+      "description": "移除抽牌直到达到存牌上限",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "还击",
+      "description": "敌方使用攻击牌时将其无效，对敌方造成2伤害，抽1张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "回忆",
+      "description": "移除从被移除的牌中选择一张加入手牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "暴躁",
+      "description": "查看自己牌组3张牌选择1张获得复制*",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "咬碎",
+      "description": "造成6点伤害获得6点护甲",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "共鸣",
+      "description": "敌方使用攻击/行动/咒术牌时:将其无效并获得其效果",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "躁动",
+      "description": "移除抽2张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "嗒啦啦噗噜噜",
+      "description": "移除，抉择:探索/战斗技能冷却-1。每场战斗只能生效1次",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "速度之靴",
+      "description": "你的回合开始时抽张牌，行动力+1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "野性咆哮",
+      "description": "将手牌变为随机牌每变化一张获得4点护甲",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "狂奔",
+      "description": "造成5点伤害若本回合使用过2张行动牌，则行动力+2",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "分岔路口",
+      "description": "移除，抉择:复制最左边的手牌或复制最右边的手牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "危急时刻",
+      "description": "仅在本回合当你使用行动牌时获得1张随机攻击牌*",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "月光",
+      "description": "移除，本次战斗每当你使用行动牌获得1点狂怒",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "亢奋",
+      "description": "移除，获得4点护甲将手牌和牌组所有行动牌的消耗降到1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "伤口自愈",
+      "description": "移除，恢复3点生命本次战斗，每使用1张行动牌，恢复1点生命",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "力量增幅",
+      "description": "移除，抽1张牌本次战斗行动力+1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "偏执",
+      "description": "移除本次战斗你的抉择效果会同时触发",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "异变",
+      "description": "造成4点穿刺伤害最左边的攻击牌变为此牌，并且下次伤害+]",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "无尽爪击",
+      "description": "移除，造成4点穿刺伤害若牌组没有无尽爪击则洗入张无尽爪击",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "狼群呼唤",
+      "description": "重新触发所有被移除的攻击牌的效果",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "斜掠爪击",
+      "description": "移除，造成4点伤害从牌组使用另1张攻击牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "普通攻击",
+      "description": "造成5点伤害",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "狼之怒火",
+      "description": "移除，造成9点伤害每有一张攻击牌被移除伤害+1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "掠食",
+      "description": "失去所有行动力获得双倍狂怒",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "逃避",
+      "description": "移除失去所有行动力获得5倍的护甲",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "魅影",
+      "description": "移除，获得最左边手牌的2张复制",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "迷幻",
+      "description": "移除，抽张牌敌方失去所有的法力",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "肌肉记忆",
+      "description": "造成7点伤害这张牌变为其他卡牌时行动力+2并抽2张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "压抑本能",
+      "description": "移除移除手牌所有攻击牌每移除1张行动力+1并抽1张牌",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "体温上升",
+      "description": "获得4点狂怒获得4点护甲",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "伐木斧",
+      "description": "回合开始时获得1张随机攻击牌*",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "耐力头巾",
+      "description": "每使用3张行动牌下回合行动力+1",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "超强耐力",
+      "description": "移除，行动力+3",
+      "classes": [
+        "狼人"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "记忆破碎",
+      "description": "移除选择并移除1张手牌获得其2张复制*",
+      "classes": [
+        "狼人"
+      ]
+    }
+  ],
+  "修女": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "窥视未来",
+      "description": "抽张牌当前祷告牌计时加快1回合",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "复杂多变",
+      "description": "从牌组抽1张攻击牌咒术牌、法力牌",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "忏悔",
+      "description": "本次战斗你的回合结束时造成4点穿刺伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "缩小射线",
+      "description": "移除使敌方拥有的所有攻击牌降低1级",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "神圣画像",
+      "description": "每当你的祷告的回合计时减少1你获得1点忏悔",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "神之手",
+      "description": "随机触发2个效果:恢复15点生命，抽3张牌，造成15点穿刺伤害获得15点护甲",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "自然印记",
+      "description": "移除，抽2张牌本次战斗，你受到的元素伤害减半",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "复仇",
+      "description": "直到下个回合受到伤害的同时敌方也会受到同样的伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "攻击祈祷",
+      "description": "根据祈祷回合数造成伤害:4/7/10/13/16",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "末日灾祸",
+      "description": "移除，本次战斗的每个回合结束时祷告冷却加快1回合",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "短暂加护",
+      "description": "获得15点护甲下次你回合开始时失去它们",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "生命吸取",
+      "description": "吸取35点生命",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "魅惑",
+      "description": "查看敌方牌顶3张牌选择1张复制",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "背叛",
+      "description": "将这张牌和敌方牌组的2张牌交换位置",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "愤怒祈祷",
+      "description": "根据祈祷回合数造成火属性伤害:5/10/15/20/25",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "厄运祈祷",
+      "description": "移除，根据祈祷回合数让对方下个回合减少抽牌1/2/3/4/5",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "救赎之光",
+      "description": "移除，造成等同于你忏悔数量的穿刺伤害吸取等量生命",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "魔术怀表",
+      "description": "抽2张牌30%几率获得额外1回合(几率逐渐降低)",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "悔过祈祷",
+      "description": "获得3点忏悔3回合后触发忏悔效果",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "虔诚",
+      "description": "获得5点法力当前祷告牌计时加快1回合",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "福音",
+      "description": "移除所有祷告加速2回合生效的祷告牌回到你的手中",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "烛台",
+      "description": "每当你的祷告的回合计时减少1造成1点伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "神之眷顾",
+      "description": "抽张牌本次战斗，你的回合开始时恢复2点生命",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "天罚",
+      "description": "选择你携带的一张攻击牌5回合后释放5次",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "重生祈祷",
+      "description": "3回合后，将2张随机祷告牌置入战场",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "生命祈祷",
+      "description": "根据祈祷回合数恢复生命:3/6/9/12/15",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "光辉祈祷",
+      "description": "根据祈祷回合数获得法力:5/10/15/20/25",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "神圣权杖",
+      "description": "将携带的所有祷告牌的复制*置入战场(祷告回合最大)",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "祷告牌",
+      "name": "厄运缠身",
+      "description": "5回合后造成40点伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "头脑风暴",
+      "description": "抽3张牌",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "秘密研究",
+      "description": "移除，获得3点法力本次战斗每回合获得3点法力",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "忏悔录",
+      "description": "回合开始时受到2点穿刺伤害获得1张忏悔II*",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "苦修",
+      "description": "触发你的忏悔效果抽1张牌",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "生命护符",
+      "description": "在你的回合免受伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预测",
+      "description": "查看敌方牌顶3张牌选择获得其中1张",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "落石",
+      "description": "造成4+战斗回合数的伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "恶魔刀刃",
+      "description": "你的回合开始时对敌方造成等同于你当前等级的伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "最后的希望",
+      "description": "移除额外进行1回合然后自己生命变为1",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "黑暗曙光",
+      "description": "移除，恢复50%损失生命造成恢复量50%的穿刺伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "净化之光",
+      "description": "恢复15点生命超出部分会转化为对敌方造成的穿刺伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "圣盾",
+      "description": "获得8点护甲",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "祝福",
+      "description": "恢复15点生命超出部分转换成护甲",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "收缩",
+      "description": "使敌方失去一半的生命最高60点",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "生命护符",
+      "description": "在你的回合免受伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "神圣庇护",
+      "description": "移除直到下个回合免疫任何伤害",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "恶魔天平",
+      "description": "抉择:获得8点法力或自己抽2张牌",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "清算时刻",
+      "description": "造成伤害，等同于你上回合造成伤害的一半",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "悼唁",
+      "description": "当前祷告牌强度翻倍所有祷告回合数+3",
+      "classes": [
+        "修女"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "治愈",
+      "description": "恢复7点生命",
+      "classes": [
+        "修女"
+      ]
+    }
+  ],
+  "机械师": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "清除威胁",
+      "description": "造成4点穿刺伤害移除敌方场上所有的牌每移除1张，造成4点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "组装站",
+      "description": "获得5点护甲随机获得2张组装牌组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "爆裂装甲",
+      "description": "失去所有护甲造成2倍伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械操控",
+      "description": "移除，你每拥有10张牌抽1张牌并且行动力+1",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "维修手臂",
+      "description": "移除，获得5点护甲下回合额外抽张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "能量轰炸",
+      "description": "行动力+1，耗尽造成3点伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "修理扳手",
+      "description": "获得5点护甲升级你的手牌2次",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "升级改造",
+      "description": "升级你拥有的牌溢出的升级转化为等量护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "充能炮",
+      "description": "造成20点穿刺伤害使用后变回1级并且升级上限+1",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "抓钩",
+      "description": "移除获得你本回合使用的上一张行动牌的复制",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "升级齿轮",
+      "description": "回合开始时升级你的手牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "瓦解",
+      "description": "造成3点穿刺伤害3次随机移除敌方3张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械拷贝",
+      "description": "移除，选择1张手牌下回合开始时获得张复制",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "钻头",
+      "description": "你每失去1点行动力造成1点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "金属音",
+      "description": "移除造成4点穿刺伤害敌方获得1点易伤",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "防御要塞",
+      "description": "造成2点穿刺伤害3次获得等同于伤害值护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "设计图纸",
+      "description": "移除，抽2张牌下回合额外抽I张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "防御火炮",
+      "description": "当你获得护甲时造成2点伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "炸药狂热",
+      "description": "行动力+1，耗尽:下回合造成10点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "弹药装填",
+      "description": "抽1张行动牌将2张随机攻击牌洗入牌组",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械传动",
+      "description": "移除，行动力+1，耗尽触发你携带卡牌的所有其他耗尽效果",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "超大功率",
+      "description": "移除本次战斗行动力+2",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "火箭推进器",
+      "description": "造成12点伤害使用牌组顶部5张牌中的所有攻击牌组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "机械炸药",
+      "description": "移除，下回合开始时造成14点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "能量积蓄",
+      "description": "造成7点雷属性伤害下回合行动力+2",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "干扰机器人",
+      "description": "回合开始时敌方获得l点易伤",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "弹幕射击",
+      "description": "使用牌组顶部3张牌中的所有攻击牌并将它们的复制洗入牌组",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "烟雾弹",
+      "description": "移除，抽1张牌直到下回合受到伤害-3",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "包罗万象",
+      "description": "移除，将5张随机牌洗入牌组，抽2张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "召唤机甲",
+      "description": "移除，获得5点护甲触发携带的牌组中所有获得护甲的效果",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "机械刃弩",
+      "description": "造成7点穿刺伤害随机移除敌方2张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械鼹鼠",
+      "description": "移除造成12点穿刺伤害获得此牌的复制组装:移除1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "终极粉碎",
+      "description": "移除，行动力+1，耗尽随机移除敌方1张牌造成3点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械熊",
+      "description": "移除，抽2张行动牌将其消耗变为0组装:获得1次护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械信使",
+      "description": "移除，抽2张牌组装:移除1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "自我修复",
+      "description": "移除，重新获得本次战斗失去过的所有护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "终极改造",
+      "description": "升级你拥有的牌2次溢出的升级转化为2点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械兔",
+      "description": "造成6点穿刺伤害你每拥有1张组装牌伤害+3组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "发电机",
+      "description": "回合开始时本次战斗行动力+1",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "镜像",
+      "description": "移除获得最左边手牌的复制",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "炸药飞艇",
+      "description": "抽1张牌获得1张2级机械炸药组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "钢铁之躯",
+      "description": "移除，行动力+1耗尽:获得5点护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "反射护盾",
+      "description": "获得5点护甲使用牌组顶部3张牌中的所有攻击牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "吞噬兽",
+      "description": "你或者敌方的卡牌被移除时造成2点穿刺伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "限制解除",
+      "description": "下回合你造成的伤害翻倍",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "烧焦",
+      "description": "敌方获得2点易伤自己获得1点易伤",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "增殖弹",
+      "description": "造成6点伤害从牌组使用1张攻击牌将此牌1级的复制洗入牌组",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械重碾",
+      "description": "造成6点伤害你拥有卡牌的数量每比敌方多1张伤害+2",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "耐力补给",
+      "description": "移除行动力+3",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械手臂",
+      "description": "移除，获得5点护甲本次战斗行动力+1本次战斗抽牌数+1组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "能量释放",
+      "description": "造成4点雷属性伤害获得1点行动力",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "机械犬",
+      "description": "移除，获得5点护甲获得1张随机牌组装:使用1张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "电流喷射",
+      "description": "行动力+1，耗尽造成5点雷属性伤害",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "弱点暴露",
+      "description": "敌方获得2点易伤",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "能量冲击",
+      "description": "造成6点雷属性伤害本次战斗每失去过1点行动力伤害+1",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "紧张感",
+      "description": "所有下回合将要生效的效果翻倍",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "弱点侦查机",
+      "description": "当敌方获得易伤时抽张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "凝视",
+      "description": "敌方使用攻击牌时:将其无效敌方获得2点易伤",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "反冲",
+      "description": "移除敌方使用行动/咒术牌时:那张牌返回手牌，敌方失去行动力和法力",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "应急干粮",
+      "description": "移除，获得2点行动力失去所有行动力时从牌组获得这张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "组装工具",
+      "description": "回合开始时抽张行动牌使其消耗变为0",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "超速",
+      "description": "抽张牌行动力+5",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "引爆",
+      "description": "移除，抽张牌立即触发所有下回合将要生效效果",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "吸尘器",
+      "description": "敌方的卡牌被移除时50%几率获得1张复制*",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "换挡",
+      "description": "移除本次战斗行动力+1",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "腐蚀药水",
+      "description": "敌方获得1点易伤抽张牌",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "能量存储",
+      "description": "失去最多3点行动力下回合获得双倍行动力",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "扰乱",
+      "description": "移除，敌方获得1点易伤下回合敌方的易伤不会消失",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "钢筋铁甲",
+      "description": "移除使你的护甲翻倍获得6点护甲",
+      "classes": [
+        "机械师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "炸药研发",
+      "description": "获得2张机械炸药下回合获得2张机械炸药",
+      "classes": [
+        "机械师"
+      ]
+    }
+  ],
+  "药剂师": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "回收装置",
+      "description": "移除，从携带的3张牌中选择1张，将其2张复制*洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "实验改良",
+      "description": "移除，获得2点强效每有1层强效消耗减少1",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "冥想",
+      "description": "抽2张牌将2张减速*洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "女巫坩埚",
+      "description": "你每有1张牌因为效果被移除造成2点穿刺伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "腐败",
+      "description": "移除，回收造成3点穿刺伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "玩火",
+      "description": "移除，获得1张燃烧药水III，抽I张牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "暗影突袭",
+      "description": "造成10点穿刺伤害恢复10%损失生命",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "提纯装置",
+      "description": "移除，获得1张效果加倍的随机牌*本次战斗，效果加倍的卡牌消耗变为0",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "贤者之石",
+      "description": "移除将你使用的下一张牌的复制*置入手牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "秘术仪",
+      "description": "每累计造成4点伤害获得1点生命上限",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "充电",
+      "description": "移除装备1张蓄电池造成1点雷属性伤害3次",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "风箱",
+      "description": "敌方使用牌时将额外触发1次烧伤伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "调合实验",
+      "description": "移除所有手牌获得等量随机牌最多获得4张",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "快速混合",
+      "description": "移除手牌消耗为1的咒术牌全部变为鸡尾酒",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "成功率0?",
+      "description": "移除，回收获得1张随机牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "治疗药",
+      "description": "恢复7点生命超出部分转换成护甲",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "变心",
+      "description": "随机获得敌方牌组中的2张牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "风筝实验",
+      "description": "造成3次1点雷属性伤害将3张闪电链接洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "能量金属",
+      "description": "移除，抽1张牌，本回合每使用1张咒术牌获得1点法力",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "鸡尾酒",
+      "description": "触发你携带的每种药水牌的效果",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "控制变量",
+      "description": "从牌组抽取两张相同名称的牌若无同名牌则改为抽1张牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "燃烧药水",
+      "description": "造成3点火属性伤害敌方获得3点烧伤",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "粘性药水",
+      "description": "造成3点伤害敌方获得3点黏着",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "反物质",
+      "description": "造成5点穿刺伤害所有反物质伤害+5",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "克隆",
+      "description": "移除，获得7点法力将手牌中所有咒术牌的复制*洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "翻腾",
+      "description": "移除，回收获得5点法力",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "魔药强效",
+      "description": "移除获得1点强效",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "稀释",
+      "description": "移除，获得手牌1张药水的1张复制获得6点法力",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "雷阵雨",
+      "description": "造成2点雷属性伤害每携带1张咒术牌额外造成1次1点雷属性伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "浓缩",
+      "description": "移除，手牌和牌组所有药水获得加倍",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "创世之力",
+      "description": "随机获得1张其他职业的牌额外获得其1张复制",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "多重感染",
+      "description": "敌方每有l种药物效果造成敌方药物效果总数半的穿刺伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "毒药桶",
+      "description": "回合开始时敌方获得2点中毒",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "闪电爆破",
+      "description": "造成6点雷属性伤害，本回合每造成过1次雷属性伤害，伤害+1",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "原始法则",
+      "description": "回合结束时造成等同于你生命上限10%的穿刺伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "化学狂暴",
+      "description": "移除，将3张魔药强效洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "连锁反应",
+      "description": "移除，抽2张牌将抽到的咒术牌加倍",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "雷暴药水",
+      "description": "回收造成4次1点雷属性伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "血瓶",
+      "description": "移除，获得15点生命上限，将4张饮血洗入牌组",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "冰冷药水",
+      "description": "造成3点水属性伤害敌方获得3点寒冷",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "暗影炼制",
+      "description": "移除，获得2张暗影药水III",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "健忘",
+      "description": "移除，获得5点护甲随机获得1张具有移除的牌*",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "强能水晶",
+      "description": "移除，升级手牌和牌组的所有牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "蓄电池",
+      "description": "当你使用咒术牌时造成1点雷属性伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "水银沙漏",
+      "description": "当你移除12张牌时移除水银沙漏获得-个额外回合",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "闪电链接",
+      "description": "造成3次1点雷属性伤害从牌组抽2张消耗为1的咒术牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "扑朔迷离",
+      "description": "移除，从牌组抽法力消耗为1，2，3的牌各一张",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "摇晃",
+      "description": "移除获得1点强效抽张牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "加护",
+      "description": "移除，抽张牌你接下来受到的3次伤害减半",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "备用口袋",
+      "description": "移除，从牌组使用所有药水牌(法力消耗照常",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "小石头",
+      "description": "移除造成1点伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "绝境反击",
+      "description": "造成自己已损失生命值一半的穿刺伤害",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "研磨",
+      "description": "移除，回收抽1张牌",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "暗影药水",
+      "description": "造成5点穿刺伤害吸取5点生命上限",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "对撞机",
+      "description": "当你连续使用同名牌时获得1张反物质每种名称的卡牌只能获得1张)",
+      "classes": [
+        "药剂师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "湮灭",
+      "description": "移除你牌组所有同名的牌，每移除1张造成5点伤害",
+      "classes": [
+        "药剂师"
+      ]
+    }
+  ],
+  "小女巫": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "飓风",
+      "description": "消耗并造成剩余法力*1的雷属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "战斗法杖",
+      "description": "当你使用攻击牌时获得2点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "记忆增幅",
+      "description": "移除，将本回合使用的下张非装备牌的2张复制*洗入牌组",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "灵感烟斗",
+      "description": "每使用5张咒术牌获得1张随机咒术牌*",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "痛苦打击",
+      "description": "造成6点伤害获得6点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "火苗",
+      "description": "造成2点火属性伤害本次战斗，你造成的火属性伤害+2",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "千刀万剐",
+      "description": "造成1点伤害重复5次",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "冰盾",
+      "description": "获得6点护甲敌方获得6点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "大雾",
+      "description": "40%几率闪避伤害持续1回合无效敌方下1张牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "咒语强化",
+      "description": "当前回合的下个咒术牌效果额外触发一次",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "凝固",
+      "description": "敌方下个回合抽牌-1并且获得3点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "寒流",
+      "description": "造成6点水属性伤害寒冷状态伤害加倍敌方获得3点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火灾",
+      "description": "造成20点火属性伤害下回合再造成20点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "巫术转移",
+      "description": "移除无效敌方的下张牌下回合额外抽I张牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "法力风暴",
+      "description": "造成10点雷属性伤害若有至少40点法力，则扣除40点法力，额外进行1回合",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "雷鸣",
+      "description": "造成5点雷属性伤害下个咒术牌无消耗",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "咒语突破",
+      "description": "手牌中所有咒术牌全部变为临时牌但是效果翻倍",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火刑",
+      "description": "获得2张炎爆术*",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法师警戒",
+      "description": "获得5点法力受到的伤害-1持续1回合",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "突发奇想",
+      "description": "查看4张随机牌，选择1张将其3张复制*洗入牌组",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法术预言",
+      "description": "获得5点法力在你的牌组中抽取1张法力牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "酸性喷雾",
+      "description": "敌方获得4点中毒",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "法力提取",
+      "description": "造成6点穿刺伤害敌方如果直接死亡自己永久获得1点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力烈焰",
+      "description": "获得5点法力造成5点火属性伤害造成火属性伤害+1",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "邪恶水晶",
+      "description": "敌方获得3点易伤",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "枯萎",
+      "description": "敌方中毒总量翻倍并获得6点中毒",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "炙热斗篷",
+      "description": "敌方使用攻击牌时对敌方造成2点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火山喷发",
+      "description": "每携带1张消耗为奇数的咒术牌造成1次4点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "魔力法杖",
+      "description": "当你获得法力时每获得2点法力造成1点伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "着魔",
+      "description": "移除，抽1张牌获得9点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "酸性炸弹",
+      "description": "敌方获得7点中毒",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "冰霜新星",
+      "description": "移除敌方获得20点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "恶魔头骨",
+      "description": "每回合抵挡1次8点以上的伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "致死霜冻",
+      "description": "造成20点水属性伤害(寒冷状态伤害加倍敌方获得5点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "特殊牌",
+      "name": "卡牌包",
+      "description": "购买这张牌时增加3张随机卡牌至你的牌组",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "法力翡翠",
+      "description": "当你使用咒术牌时抽1张牌C-回合至多抽3张",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "冰霜护符",
+      "description": "回合开始时获得3点法力敌方获得3点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "毒爆",
+      "description": "立即触发2次敌方的中毒的效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "女巫之书",
+      "description": "你的回合开始时从牌组中抽取1张咒术牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力护盾",
+      "description": "移除，获得4点法力直到下回合，每受到2点伤害，消耗1法力来抵消",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "魔力法杖",
+      "description": "当你获得法力时每获得2点法力造成1点伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "咒语吞噬",
+      "description": "选择并移除牌组中最多3张牌，若移除了咒术牌，触发其效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "移动施法",
+      "description": "获得7点法力行动力+2",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "风之石",
+      "description": "造成4点雷属性伤害从牌组抽1张咒术牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力冰霜",
+      "description": "获得5点法力造成5点水属性伤害敌方获得5点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "传送门",
+      "description": "移除，抽2张牌如果是咒术牌则将其法力消耗变为0",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "回音",
+      "description": "移除，回合结束时获得本回合使用的每种咒术牌的复制*",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力沉淀",
+      "description": "移除，抽1张牌下次卡牌造成伤害时恢复等量法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "暴风雪",
+      "description": "造成12点水属性伤害寒冷状态伤害加倍敌方获得4点寒冷",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预言",
+      "description": "从牌组中选1张牌加入手牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "海潮汹涌",
+      "description": "每携带1张消耗为偶数的咒术牌获得4点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "毒性蔓延",
+      "description": "敌方每有1点中毒便获得1点寒冷然后敌方获得3点中毒",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "治疗药膏",
+      "description": "获得5点法力恢复5点生命",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "法术塑盾",
+      "description": "移除本次战斗你消耗的法力将转化为护甲",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "女巫之书",
+      "description": "你的回合开始时从牌组中抽取1张咒术牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力之潮",
+      "description": "获得12点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "隐藏",
+      "description": "移除获得物理免疫持续1回合",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力膨胀",
+      "description": "获得5点法力且本回合下1张咒术牌额外增加1次效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "催眠术",
+      "description": "移除对方失去所有行动力每失去1点你抽1张牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "智慧",
+      "description": "获得5点法力抽1张牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力源泉",
+      "description": "这回合法力消耗减少5点",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火焰束缚",
+      "description": "造成3点火属性伤害本次战斗，你造成的火属性伤害+3",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "饱食",
+      "description": "使当前法力翻倍至多增加20点)",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "能量饮料",
+      "description": "移除获得25点法力",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火球",
+      "description": "造成18点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力结界",
+      "description": "获得5点法力无效敌方的下1张牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "灵感",
+      "description": "获得5点法力然后在你的牌组中抽取1张咒术牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "火把",
+      "description": "当你造成物理伤害时造成1点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力贯穿",
+      "description": "获得5点法力造成1点火属性伤害3次",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "钻研术",
+      "description": "抽1张牌并造成10点伤害若手牌卡牌类型均不同则重复这个效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "炎爆术",
+      "description": "造成30点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "惊奇卷轴",
+      "description": "获得5点法力获得1张随机咒术牌*",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "魔术飞刀",
+      "description": "触发你携带的随机2张攻击牌的效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火焰冲击",
+      "description": "造成10点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "挥舞法杖",
+      "description": "抽1张法力牌随机获得你携带的1张法力消耗不低于5的咒术牌的复制*",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "次元魔法",
+      "description": "移除所有手牌抽移除数量的牌触发移除的咒术牌的效果",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "执念恶灵",
+      "description": "移除对敌方造成10点穿刺伤害下回合开始时重新获得",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "雷云",
+      "description": "造成5点雷属性伤害每剩余1点法力，额外增加1点雷属性伤害(最多50点)",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火墙",
+      "description": "直到下个回合当敌方使用攻击牌时受到2点火属性伤害",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "转啊转",
+      "description": "回合结束前，每使用1张行动牌，下一张咒术牌效果翻倍",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "灾难",
+      "description": "造成35点水属性伤害破坏敌方所有装备牌与祷告牌",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "空间撕裂",
+      "description": "从3张其他职业的咒术牌*中选择1张获得其效果加倍",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "隐形斗篷",
+      "description": "敌方每回合使用的第1张牌无效(无法叠加)",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "快速施法",
+      "description": "本次战斗法力消耗-1",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "燃烧果实",
+      "description": "回合开始时获得1张火球、",
+      "classes": [
+        "小女巫"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "水晶球",
+      "description": "抽张牌并获得其复制*",
+      "classes": [
+        "小女巫"
+      ]
+    }
+  ],
+  "小猪妖": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "飞去来",
+      "description": "造成5点伤害若这张牌被丢弃回到手牌并伤害+5",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "射雁舞",
+      "description": "每装备了1件装备造成1次4点伤害",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "冷箭",
+      "description": "造成6点伤害无效敌方下一张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "贴身护甲",
+      "description": "获得4点护甲将这张牌移回手牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "火焰箭",
+      "description": "造成6点伤害所有手牌伤害+2",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "土遁术",
+      "description": "获得6点护甲行动力+3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "猪突豨勇",
+      "description": "消耗剩余行动力每消耗1点造成3点伤害并获得等量护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "千斤踏",
+      "description": "造成3点伤害当你造成伤害时手牌中这张牌伤害+]",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "投石器",
+      "description": "每使用1张行动牌随机1张手牌伤害+1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "横冲直撞",
+      "description": "本回合你的攻击牌额外触发I次效果",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "獠牙冲",
+      "description": "造成4点伤害当你使用行动牌时手牌中这张牌伤害+2",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "卜筮术",
+      "description": "随机一张手牌伤害+7",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "走为上策",
+      "description": "直到下回合受到伤害-3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "疾风箭",
+      "description": "造成6点伤害行动力+1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "连环弩",
+      "description": "每丢弃3张牌抽1张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "顽抗",
+      "description": "抽2张牌使其伤害+4",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "装神弄鬼",
+      "description": "敌方下回合开始时丢弃2张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵敏嗅觉",
+      "description": "将你伤害最高的卡牌加入手牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "飞鱼袋",
+      "description": "当你使用一张箭牌获得2点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "悍勇",
+      "description": "每有1张手牌行动力+1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "仿造术",
+      "description": "选择并复制你装备着的一张装备牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "无底袋",
+      "description": "回合结束时丢弃所有手牌下回合抽等量手牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "袖箭",
+      "description": "回合结束时造成7点伤害这张牌被丢弃时装备1张复制",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "滑行",
+      "description": "抽1张牌行动力+3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "飞身踢",
+      "description": "使1张随机手牌伤害翻倍",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "瑟缩",
+      "description": "获得3点护甲每装备1件装备重复1次",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "泥浆浴",
+      "description": "获得2点护甲4次",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "家传秘术",
+      "description": "造成17点伤害若这张牌被丢弃回到手牌并消耗-1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "顽抗",
+      "description": "抽2张牌使其伤害+4",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "美味肉包",
+      "description": "每使用2张攻击牌行动力+1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "竹刺篾片",
+      "description": "每丢弃1张牌造成2点伤害",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "猪猪滚球",
+      "description": "造成4点伤害此牌伤害+1移回手牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "急中生智",
+      "description": "获得1张随机行动牌急中生智被丢弃时获得2张随机行动牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "家传锦囊",
+      "description": "每使用4张行动牌抽张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "妙蹄空空",
+      "description": "获得2张随机攻击牌*",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "泥浆尖壳",
+      "description": "每使用1张行动牌获得1点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "蓄势",
+      "description": "你的手牌伤害+3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "粗制箭",
+      "description": "造成4点伤害在你获得护甲时手牌中此牌伤害+1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "逃生",
+      "description": "丢弃所有手牌抽5张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "分身术",
+      "description": "选择最多3张手牌丢弃获得各1张复制",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "飞沙",
+      "description": "造成9点伤害这张牌被丢弃时获得9点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "磨刀石",
+      "description": "当你的卡牌伤害增加时额外增加1点",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "钢鬃",
+      "description": "获得5点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "精准的箭",
+      "description": "造成5点伤害抽2张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "窥查",
+      "description": "抽2张牌下回合行动力+2",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "羽毛箭",
+      "description": "造成6点伤害抽张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "缓兵之计",
+      "description": "丢弃牌组所有攻击牌抽1张牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "贪食",
+      "description": "抽取消耗最高的行动牌获得等同于其消耗的行动力",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "厚皮",
+      "description": "获得4点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "木甲",
+      "description": "敌方使用玫击牌后你获得1点护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "名字很长的独门绝技",
+      "description": "造成1点伤害当与这张牌不同的手牌伤害增加时手牌这张牌伤害也增加",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "荆棘草甲",
+      "description": "获得护甲时造成2点伤害",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "妖怪长枪",
+      "description": "回合结束时随机张手牌伤害+2",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "妈妈的水葫芦",
+      "description": "抽2张牌(战斗开始时获得该牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "仿造术",
+      "description": "选择并复制你装备着的一张装备牌",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "妙计",
+      "description": "选择1张手牌使其伤害翻倍并将其丢弃",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "蓄势",
+      "description": "你的手牌伤害+3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "名字很长的独门绝技",
+      "description": "造成1点伤害当与这张牌不同的手牌伤害增加时手牌这张牌伤害也增加",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "投掷箭",
+      "description": "造成7点伤害被其他效果丢弃时造成7点伤害2次",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "瞌睡咒",
+      "description": "敌方所有卡牌伤害-1",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "闪电弩",
+      "description": "每抽张牌造成1点伤害",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "舍身冲撞",
+      "description": "失去所有护甲造成3倍的伤害",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "走为上策",
+      "description": "直到下回合受到伤害-3",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "祖先护符",
+      "description": "回合开始时你的手牌伤害+2",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "钻心箭",
+      "description": "造成1点伤害4次",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "凌空闪",
+      "description": "造成3点伤害2次获得等量护甲",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂出窍",
+      "description": "移除获得1个额外回合",
+      "classes": [
+        "小猪妖"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "皮糙肉厚",
+      "description": "抽3张牌行动力+3获得护甲时手牌这张牌消耗-1",
+      "classes": [
+        "小猪妖"
+      ]
+    }
+  ],
+  "调灵师": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "雾灵",
+      "description": "合成素材造成6点水属性伤害合成时，复制雾灵以外的素材到手牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "自然冥想",
+      "description": "移除，获得8点法力本次战斗行动力+1",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "放归",
+      "description": "移除手牌所有灵兽回收合成素材并使其伤害翻倍",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "冷风",
+      "description": "随机获得1张素材敌方获得10点寒冷",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "风灵",
+      "description": "合成素材造成4点雷属性伤害抽张牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "心如止水",
+      "description": "获得6点护甲获得6点法力当你合成时将这张牌置入手牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "复苏",
+      "description": "获得10点法力成长:这张牌额外获得5点法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "成长之心",
+      "description": "抽2张牌，并触发其成长效果，优先抽取成长牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "花灵",
+      "description": "合成素材造成5点伤害合成时，合成产物法力消耗翻倍，伤害翻倍",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "先灵",
+      "description": "合成素材造成5点伤害无效敌方下1张牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "毒灵",
+      "description": "合成素材造成5点穿刺伤害施加等量中毒",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "光灵",
+      "description": "合成素材造成4点穿刺伤害获得伤害值一半的法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预言未来",
+      "description": "下一次查看卡牌时可以选择任意数量的卡牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "星灵",
+      "description": "合成素材造成5点伤害伤害重复1次",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "鹰翎神帽",
+      "description": "回合开始时获得6点法力抽1张牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "地灵",
+      "description": "合成素材造成6点伤害恢复伤害值一半的生命",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "日灵",
+      "description": "合成素材造成5点火属性伤害被移除时获得1张复制",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "洞悉万物",
+      "description": "移除，查看牌组5张牌选择2张牌抽取",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "自然循环",
+      "description": "选择并移除张手牌抽2张牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵能流转",
+      "description": "查看2张随机素材牌选择1张获得",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "亲近自然",
+      "description": "获得6点法力触发手牌成长效果",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "请灵",
+      "description": "查看牌组3张牌选择1张加入手牌若选择了素材则获得1张复制",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "星罗棋布",
+      "description": "获得12点法力从牌组使用素材直到你耗尽法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "掌控自然",
+      "description": "移除，将本回合使用的上一张牌移回手牌使其消耗减半",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "唤灵",
+      "description": "获得5点法力从牌组抽1张法力消耗最高的牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "仰观宇宙",
+      "description": "本次战斗抽牌数+1合成卡牌所需素材数+1",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "草灵",
+      "description": "合成素材造成1点伤害成长:伤害+3",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "降灵",
+      "description": "造成5点穿刺伤害手牌法力消耗-1当你合成时将这张牌置入手牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "海灵",
+      "description": "合成素材造成5点水属性伤害返回牌组顶部",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "冰灵",
+      "description": "合成素材造成6点水属性伤害施加等量寒冷",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "起风",
+      "description": "抽2张牌，行动力+2成长:行动力消耗-1",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "万物生长",
+      "description": "获得8点法力成长:获得4点护甲",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "灵能结晶",
+      "description": "移除获得等同于手牌法力消耗之和的法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "橡树之心",
+      "description": "每触发1个成长效果获得2点护甲",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "拜火",
+      "description": "触发手牌成长效果2次",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "自然仪杖",
+      "description": "合成时，移除这张牌获得10点法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "占星",
+      "description": "本次战斗查看卡牌时可以额外选择1张",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "回旋",
+      "description": "获得6点法力将你本回合使用的上1张牌移回牌组顶",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "神威",
+      "description": "抽1张牌触发手牌成长效果",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "骨卜",
+      "description": "移除，抽1张牌手牌法力消耗-1",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "月灵",
+      "description": "合成素材，移除造成3点穿刺伤害伤害重复1次",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "万物归一",
+      "description": "移除，将手中所有素材以及灵兽直接合成",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "石灵",
+      "description": "合成素材造成6点伤害",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "三生万物",
+      "description": "选择手牌1张素材获得2张复制并将这3张牌直接合成",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "影灵",
+      "description": "合成素材造成5点穿刺伤害合成时，复制合成产物",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "雪灵",
+      "description": "合成素材造成8点水属性伤害成长:法力消耗减半",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "神谕术",
+      "description": "移除，抽张牌本次战斗.查看卡牌时额外查看1张牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵兽呼唤",
+      "description": "移除，将本次战斗合成过的所有灵兽移回手牌",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "树灵",
+      "description": "合成素材造成1点伤害成长:伤害+8",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "快速调灵",
+      "description": "查看4张随机素材选择其中2张直接合成",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "往事书",
+      "description": "当你查看你的卡牌时使被查看的牌伤害+4",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "火灵",
+      "description": "合成素材造成6点火属性伤害合成时，获得1张火灵",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "观者面具",
+      "description": "回合结束时造成1点穿刺伤害本次战斗每查看过1张牌，伤害+1",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵媒术",
+      "description": "移除查看牌组5张素材牌选择1张获得",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "滋养",
+      "description": "触发手牌和牌组所有成长效果",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "捕梦网",
+      "description": "查看3张随机素材牌选择1张获得成长:额外查看1张",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "水灵",
+      "description": "合成素材造成7点水属性伤害合成时，获得7点法力",
+      "classes": [
+        "调灵师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "亡灵",
+      "description": "合成素材造成13点火属性伤害合成时，移除合成产物",
+      "classes": [
+        "调灵师"
+      ]
+    }
+  ],
+  "魔术师": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "天降炸弹",
+      "description": "抽2张牌使用其他牌时这张牌消耗-1",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "魔术力场",
+      "description": "本回合，当反制牌置入战场时，抽1张牌(最多3张)",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "误导",
+      "description": "敌方使用攻击牌时:随机获得敌方1张手牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "连锁机关",
+      "description": "敌方回合反制牌触发时:造成2次2点伤害敌方回合结束前受到伤害+3",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "备用牌盒",
+      "description": "触发3次反制牌后破坏这张牌被破坏时获得2张鬼牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "银色披风",
+      "description": "回合开始时从牌组使用张反制牌或攻击牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "念力爆破",
+      "description": "造成30点穿刺伤害",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "木偶戏法",
+      "description": "获得你接下来使用的1张反制牌的2张复制*",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "布满陷阱",
+      "description": "获得你接下来使用的1张反制牌的复制*",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "必杀扑克",
+      "description": "造成6点伤害本回合你每使用过1次咒术牌，伤害+1",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "吹气",
+      "description": "获得5点法力手牌中最高的法力消耗变为0",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "魔术帘幕",
+      "description": "这回合法力消耗减少1点，抽1张牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "魔术棒",
+      "description": "回合结束时手中的咒术牌法力消耗-4",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "变换",
+      "description": "从牌组抽I张咒术牌交换手牌中最高和最低的法力消耗",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "清晰术",
+      "description": "这回合法力消耗减少3点",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "复制道具",
+      "description": "选择并破坏一张装备牌将其2张复制洗入牌组",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "魔术手套",
+      "description": "使用2张行动牌后破坏这张牌被破坏时,将3张恶作剧洗入敌方牌组",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "超能装置",
+      "description": "每使用2张攻击牌获得一张念力爆破*",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "诡计",
+      "description": "移除从牌组使用3张反制牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "舞台剧",
+      "description": "移除，获得1张随机反制牌*",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "包扎伤口",
+      "description": "丢弃所有手牌抽2张牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "遗失",
+      "description": "抽3张牌然后丢弃2张手牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "幻术",
+      "description": "破坏你的装备牌每破坏1张本次战斗伤害+2",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "巧夺",
+      "description": "敌方回合反制牌触发时:随机获得敌方1张手牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "魔术丝帽",
+      "description": "当你使用反制牌的时候敌方获得2点流血",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "杂技",
+      "description": "移除，从牌组使用并移除3张攻击牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "扑克飞镖",
+      "description": "造成2点伤害这张牌回到手牌且法力消耗+1",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "充能棒",
+      "description": "使用2张咒术牌后破坏装备区域的此牌被破坏时，抽2张牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "千变万化",
+      "description": "抽2张牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "暗箱操作",
+      "description": "复原所有高于原始伤害的法力消耗",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "恶作剧惊魂",
+      "description": "造成敌方恶作剧数量3倍的穿刺伤害，将1张恶作剧洗入敌方牌组",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "回收",
+      "description": "丢弃所有手牌并重新抽相同数量的牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "帽子戏法",
+      "description": "移除任意方使用攻击牌时获得其2张复制*",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "鬼牌",
+      "description": "这张牌视为你使用的上一张咒术牌",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "悬浮",
+      "description": "下1张咒术牌额外生效2次(对悬浮无效)",
+      "classes": [
+        "魔术师"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "千把刀",
+      "description": "每携带1张攻击牌，便造成1次4点伤害",
+      "classes": [
+        "魔术师"
+      ]
+    }
+  ],
+  "通用": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "背刺",
+      "description": "造成2点伤害本回合每使用1张行动牌此牌伤害+1",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "信仰自然",
+      "description": "抽1张牌使其伤害翻倍",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "法力牌",
+      "name": "法力",
+      "description": "获得6点法力",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "嘲讽",
+      "description": "双方各抽3张牌敌方丢弃所有非玫击牌",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "反制牌",
+      "name": "下马威",
+      "description": "敌方使用攻击牌时:造成6点伤害，抽1张牌",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "飞奔",
+      "description": "行动力+2，抽2张牌",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "生灵",
+      "description": "合成素材造成5点穿刺伤害成长:触发自身效果",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "狂战斧",
+      "description": "每当你使用1张普通攻击将1张复制*加入手牌",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "咒术牌",
+      "name": "元素波动",
+      "description": "造成2点火与2点水与2点雷属性伤害",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "处决",
+      "description": "造成2点伤害敌方生命低于30%时造成10倍伤害",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "月光法典",
+      "description": "你的回合开始时获得3点法力",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "原始配方",
+      "description": "回合开始时，移除这张牌，抽1张牌获得3点法力",
+      "classes": []
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "捕兽夹",
+      "description": "敌方每次使用攻击牌对其造成1点伤害其每有一张手牌伤害+",
+      "classes": []
+    }
+  ],
+  "游侠": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "取舍",
+      "description": "抽2张牌然后丢弃1张手牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "出血",
+      "description": "敌方获得8点流血抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "欲望",
+      "description": "移除,抽张牌获得2金币",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "隐藏服",
+      "description": "10%几率闪避伤害这个效果闪避成功时抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "灵巧飞刀",
+      "description": "闪避成功时，造成6点雷属性伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "佣兵小队",
+      "description": "从3张随机牌*中选择1张获得",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "锯齿箭",
+      "description": "你造成的伤害+1",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "仓促治疗",
+      "description": "恢复4点生命抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "毒液",
+      "description": "敌方获得5点中毒",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "躲闪",
+      "description": "抽1张牌25%几率闪避伤害持续1回合",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "疾跑",
+      "description": "抽3张牌，行动力+3",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "箭袋",
+      "description": "回合开始时抽I张箭牌使其伤害+3",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "箭袋",
+      "description": "每造成3次物理伤害造成1点穿刺伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "割破钱袋",
+      "description": "移除，获得2金币造成6点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "急行",
+      "description": "闪避敌方下次伤害抽张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "毒伤",
+      "description": "敌方获得4点中毒抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "倍击弹弓",
+      "description": "你最后的手牌造成的伤害加倍",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "骨棒",
+      "description": "你将牌丢弃或移除时对敌方造成2点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "逃跑",
+      "description": "移除持续1回合免疫任何伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "飞踢",
+      "description": "造成1点伤害，抽1张牌如果是本回合使用的第一张牌，则伤害+9",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "极限闪避",
+      "description": "40%几率闪避伤害持续1回合敌方抽3张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "追击",
+      "description": "本回合每使用过1张行动牌，造成2点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "加速",
+      "description": "抽张牌，行动力+2",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "长弓",
+      "description": "每使用1张行动牌对敌方造成1点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "残影",
+      "description": "抽1张牌，行动力+1下个回合额外抽1张牌，获得1行动力",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "疯狂",
+      "description": "直到下回合每丢弃1张手牌造成5点穿刺伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "万箭齐发",
+      "description": "从牌组选择一张牌抽取其所有同名牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "磨砺",
+      "description": "选择移除1-3张手牌每移除1张行动力+1并抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "敏捷",
+      "description": "抽I张牌，行动力+3",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "熟能生巧",
+      "description": "移除，选择1张手牌本次战斗该牌的同名牌消耗为0",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "缴械",
+      "description": "获得敌方场上的1张装备牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "兴奋",
+      "description": "造成1点伤害2次抽I张牌，行动力+1",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "流血箭",
+      "description": "敌方获得16点流血",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂羁绊",
+      "description": "获得护甲*5如果这张牌被选择丢弃造成5点伤害获得这张牌的复制*",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预备路线",
+      "description": "抽张牌若这张牌因为其它效果被丢弃，抽2张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预备攻击",
+      "description": "造成2点穿刺伤害抽1张牌若因为其它效果被丢弃造成15穿刺伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "重型弩炮",
+      "description": "回合开始时丢弃所有手牌再抽等量牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "回旋镖",
+      "description": "造成5点伤害将这张牌放回牌组顶部并且本回合回旋镖伤害+10",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "密谋",
+      "description": "抽张牌并获得其复制*",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "长弓",
+      "description": "每使用1张行动牌对敌方造成1点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "感染",
+      "description": "敌方获得4点中毒",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "上膛",
+      "description": "下一张攻击牌额外触发2次",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "伺机待发",
+      "description": "移除，将2张佯攻*加入手牌佯攻:抽张牌)",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "精准打击",
+      "description": "造成5点伤害，自己每有1张手牌伤害+1",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "沉痛打击",
+      "description": "造成3点伤害失去手牌和行动力每失去1张手牌或1点行动力，伤害+3",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "致命匕首",
+      "description": "回合结束时消耗所有行动力每消耗1点，造成2点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "活力护符",
+      "description": "回合开始时行动力+2",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "绊倒",
+      "description": "敌方每使用1张牌会随机丢弃1张牌，持续1回合",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "禁言",
+      "description": "抽张牌无效敌方的下1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "灵魂冲击",
+      "description": "丢弃1张手牌，对敌方造成11点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "灵巧护符",
+      "description": "25%几率闪避伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "节约",
+      "description": "随机获得2张本回合弃掉的牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "以静制动",
+      "description": "移除，直到下个回合受到>3的伤害减少到3抽张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "窃取",
+      "description": "移除获得3金币",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "激励",
+      "description": "造成1点伤害2次抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "侧踢",
+      "description": "造成4点伤害敌方下个回合抽牌-1",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "模仿",
+      "description": "复制本回合已使用的1张行动牌的效果",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "预备治疗",
+      "description": "恢复2点生命，抽1张牌若因为其它效果被丢弃恢复10点生命",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "幽灵之刃",
+      "description": "每额外抽1次牌对敌方造成1点伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "奇袭",
+      "description": "从敌方初始牌组中选择一张获得",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "致命伤",
+      "description": "抽1张牌，行动力+1敌方获得2点中毒",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "灵巧护符",
+      "description": "25%几率闪避伤害",
+      "classes": [
+        "游侠"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "暗器",
+      "description": "丢弃牌组顶部5张牌抽1张牌",
+      "classes": [
+        "游侠"
+      ]
+    }
+  ],
+  "女骑士": [
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "拍卖券",
+      "description": "抽2张牌，自己场上每有1件装备消耗-1",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "剧毒匕首",
+      "description": "每使用2张攻击牌敌方获得1点中毒",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "绝对防御",
+      "description": "获得6点护甲，抽I张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "石化皮肤",
+      "description": "移除，获得4点护甲直到下回合受到伤害减少2点",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "天使手镜",
+      "description": "你的回合开始时从牌组中随机复制1张*(非装备)牌至手牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "连击",
+      "description": "这张牌视为你使用的上一张攻击牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "致命武器",
+      "description": "每装备了1件装备造成1次2点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "筹谋",
+      "description": "抽张牌，本回合下次卡牌的伤害翻倍",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "旋风斧",
+      "description": "触发你携带的随机4张攻击牌的效果",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "殉道铠甲",
+      "description": "你的回合开始时受到1点穿刺伤害获得5点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "龙鳞铠甲",
+      "description": "你受到的所有伤害-1",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "弱点侦查",
+      "description": "本回合的下次卡牌的伤害翻倍",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "圆盾",
+      "description": "回合开始时获得4点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "力量透支",
+      "description": "抽2张牌下回合少抽I张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "剧毒匕首",
+      "description": "每使用2张攻击牌敌方获得1点中毒",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "贪婪",
+      "description": "抽5张牌丢弃所有非攻击牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "破坏",
+      "description": "破坏敌方1张装备牌如果成功，则对敌方造成3点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "娴熟魔术",
+      "description": "将2张恶作剧放入敌方牌组，敌方下个回合抽牌时随机丢弃1张",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "忠诚",
+      "description": "移除获得1点行动力受到1点穿刺伤害抽张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "勇气旗帜",
+      "description": "你的回合开始时敌方获得1张普通攻击自己抽张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "马蹄铁",
+      "description": "回合开始时每有一件装备获得1点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "雷刃",
+      "description": "每使用1张攻击牌造成1点雷属性伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "突袭",
+      "description": "移除抽3张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "战斗号角",
+      "description": "移除，本回合每使用1张攻击牌，抽1张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "怒火攻击",
+      "description": "造成5点火属性伤害已损失生命每有5点伤害+1",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "迅捷攻击",
+      "description": "造成5点伤害抽张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "绝妙收藏",
+      "description": "移除，获得6点护甲获得1张随机装备牌*",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "拳击",
+      "description": "移除，造成5点伤害获得1张普通攻击III",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "撞击",
+      "description": "造成自己当前生命的30%的伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "舍命相搏",
+      "description": "对敌方造成9点伤害对自己造成1点穿刺伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "支援",
+      "description": "造成1点伤害，抽1张牌当你使用攻击牌时，从牌组获得这张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "二次打击",
+      "description": "造成2点伤害抽2张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "殉道护符",
+      "description": "你的回合开始时受到1点穿刺伤害抽张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "小丑戏法",
+      "description": "将2张恶作剧洗入敌方的牌组",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "风暴攻击",
+      "description": "造成6点雷属性伤害本回合造成伤害+1",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "神圣攻击",
+      "description": "造成4点伤害恢复等量生命",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "天使庇护",
+      "description": "获得10点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "雷刃",
+      "description": "每使用1张攻击牌造成1点雷属性伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "粉碎",
+      "description": "造成15点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "短兵相接",
+      "description": "移除装备1把短剑和1个圆盾",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "灵魂打击",
+      "description": "造成5点伤害如果这张牌杀死敌方自己永久获得2点生命",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "殉道之剑",
+      "description": "你对自己造成伤害时本回合下次造成伤害翻倍",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "圆盾",
+      "description": "回合开始时获得4点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "飞斧",
+      "description": "每回合使用的第1张攻击牌效果翻倍",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "短剑",
+      "description": "每使用2张攻击牌造成1点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "力量祝福",
+      "description": "直到回合结束前造成伤害+3",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "猛劈",
+      "description": "造成5点伤害双方下回合少抽张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "吸血鬼剑",
+      "description": "每累计造成4点伤害获得1点生命值",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "死守",
+      "description": "丢弃所有手牌，每丢弃1张，获得6点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "勇敢的心",
+      "description": "抽1张牌获得1张随机攻击牌*",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "盾牌格挡",
+      "description": "获得5点护甲手牌最左边的攻击牌变为这张牌的复制",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "短剑",
+      "description": "每使用2张攻击牌造成1点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "无畏",
+      "description": "抽3张牌下回合少抽3张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "苦守",
+      "description": "受到1点穿刺伤害获得10点护甲抽1张牌",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "尖刺壁垒",
+      "description": "回合结束时你每有4点护甲造成1点伤害",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "蓄力一击",
+      "description": "移除，造成3点伤害敌方失去所有行动力每失去1点伤害+3",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "攻击牌",
+      "name": "尖刺盾牌",
+      "description": "造成5点伤害直到下个回合，自己受到伤害减少1点",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "装备牌",
+      "name": "古怪符文",
+      "description": "敌方在他自己的回合受到的伤害+3",
+      "classes": [
+        "女骑士"
+      ]
+    },
+    {
+      "version": "经典模式",
+      "game": "月圆之夜",
+      "card_type": "行动牌",
+      "name": "罗生门",
+      "description": "直到下回合每造成1点伤害获得1点护甲",
+      "classes": [
+        "女骑士"
+      ]
+    }
+  ]
+}
